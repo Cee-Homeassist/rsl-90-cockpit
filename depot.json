@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "start_date": "2026-12-01",
+  "start_eur": 10000,
+  "positions_as_of": "2026-12-01",
+  "updated_at": "2026-12-08T20:24:29+01:00",
+  "cash_eur": 35.03,
+  "previous_close": {
+    "at": "2026-12-07T22:00:00+01:00",
+    "equity_eur": 10120.99
+  },
+  "markets": {
+    "NDX": "open",
+    "HDAX": "closed"
+  },
+  "usd_eur": {
+    "rate": 0.919963,
+    "at": "2026-12-08T20:24:12+01:00"
+  },
+  "history": [
+    {
+      "at": "2026-12-01T22:00:00+01:00",
+      "equity_eur": 9988.47
+    },
+    {
+      "at": "2026-12-02T22:00:00+01:00",
+      "equity_eur": 10088.44
+    },
+    {
+      "at": "2026-12-03T22:00:00+01:00",
+      "equity_eur": 9985.29
+    },
+    {
+      "at": "2026-12-04T22:00:00+01:00",
+      "equity_eur": 10106.08
+    },
+    {
+      "at": "2026-12-07T22:00:00+01:00",
+      "equity_eur": 10120.99
+    },
+    {
+      "at": "2026-12-08T20:24:29+01:00",
+      "equity_eur": 10129.26
+    }
+  ],
+  "positions": [
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.1168,
+      "entry_price": 968.41,
+      "cost_eur": 996.5,
+      "quote_price": 1059.07,
+      "quote_at": "2026-12-08T20:24:29+01:00",
+      "quote_type": "last",
+      "value_eur": 1088.1
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 4.4746,
+      "entry_price": 241.71,
+      "cost_eur": 996.5,
+      "quote_price": 252.88,
+      "quote_at": "2026-12-08T20:24:27+01:00",
+      "quote_type": "last",
+      "value_eur": 1040.97
+    },
+    {
+      "ticker": "IDXX",
+      "name": "Idexx Laboratories",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.5224,
+      "entry_price": 710.42,
+      "cost_eur": 996.5,
+      "quote_price": 723.18,
+      "quote_at": "2026-12-08T20:23:19+01:00",
+      "quote_type": "last",
+      "value_eur": 1012.85
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 2.234,
+      "entry_price": 484.12,
+      "cost_eur": 996.5,
+      "quote_price": 490.44,
+      "quote_at": "2026-12-08T20:23:55+01:00",
+      "quote_type": "last",
+      "value_eur": 1007.95
+    },
+    {
+      "ticker": "APP",
+      "name": "AppLovin",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 2.6174,
+      "entry_price": 413.2,
+      "cost_eur": 996.5,
+      "quote_price": 418.18,
+      "quote_at": "2026-12-08T20:24:29+01:00",
+      "quote_type": "last",
+      "value_eur": 1006.94
+    },
+    {
+      "ticker": "HEI.DE",
+      "name": "Heidelberg Materials AG",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 5.3509,
+      "entry_price": 185.95,
+      "cost_eur": 996.5,
+      "quote_price": 187.55,
+      "quote_at": "2026-12-08T17:39:40+01:00",
+      "quote_type": "close",
+      "value_eur": 1003.56
+    },
+    {
+      "ticker": "GEHC",
+      "name": "GE HealthCare",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 13.0291,
+      "entry_price": 83.01,
+      "cost_eur": 996.5,
+      "quote_price": 83.54,
+      "quote_at": "2026-12-08T20:24:28+01:00",
+      "quote_type": "last",
+      "value_eur": 1001.33
+    },
+    {
+      "ticker": "ZAL.DE",
+      "name": "Zalando SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 34.1807,
+      "entry_price": 29.11,
+      "cost_eur": 996.5,
+      "quote_price": 28.66,
+      "quote_at": "2026-12-08T17:39:39+01:00",
+      "quote_type": "close",
+      "value_eur": 979.62
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 6.198,
+      "entry_price": 174.5,
+      "cost_eur": 996.5,
+      "quote_price": 171.3,
+      "quote_at": "2026-12-08T20:24:29+01:00",
+      "quote_type": "last",
+      "value_eur": 976.74
+    },
+    {
+      "ticker": "EUZ.DE",
+      "name": "Eckert & Ziegler SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 62.776,
+      "entry_price": 15.85,
+      "cost_eur": 996.5,
+      "quote_price": 15.55,
+      "quote_at": "2026-12-08T17:35:00+01:00",
+      "quote_type": "close",
+      "value_eur": 976.17
+    }
+  ]
+}
