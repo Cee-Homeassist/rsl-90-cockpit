@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-08T20:24:29+01:00",
+  "updated_at": "2026-12-08T20:32:04+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-07T22:00:00+01:00",
@@ -14,8 +14,8 @@
     "HDAX": "closed"
   },
   "usd_eur": {
-    "rate": 0.919963,
-    "at": "2026-12-08T20:24:12+01:00"
+    "rate": 0.920132,
+    "at": "2026-12-08T20:32:04+01:00"
   },
   "history": [
     {
@@ -41,6 +41,10 @@
     {
       "at": "2026-12-08T20:24:29+01:00",
       "equity_eur": 10129.26
+    },
+    {
+      "at": "2026-12-08T20:32:04+01:00",
+      "equity_eur": 10136.19
     }
   ],
   "positions": [
@@ -50,12 +54,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 1.1168,
-      "entry_price": 968.41,
+      "entry_price": 968.2,
       "cost_eur": 996.5,
-      "quote_price": 1059.07,
-      "quote_at": "2026-12-08T20:24:29+01:00",
+      "quote_price": 1060.12,
+      "quote_at": "2026-12-08T20:31:56+01:00",
       "quote_type": "last",
-      "value_eur": 1088.1
+      "value_eur": 1089.38
     },
     {
       "ticker": "MRNA",
@@ -63,12 +67,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 4.4746,
-      "entry_price": 241.71,
+      "entry_price": 241.65,
       "cost_eur": 996.5,
-      "quote_price": 252.88,
-      "quote_at": "2026-12-08T20:24:27+01:00",
+      "quote_price": 252.93,
+      "quote_at": "2026-12-08T20:31:59+01:00",
       "quote_type": "last",
-      "value_eur": 1040.97
+      "value_eur": 1041.37
     },
     {
       "ticker": "IDXX",
@@ -76,25 +80,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 1.5224,
-      "entry_price": 710.42,
+      "entry_price": 710.27,
       "cost_eur": 996.5,
-      "quote_price": 723.18,
-      "quote_at": "2026-12-08T20:23:19+01:00",
+      "quote_price": 724.4,
+      "quote_at": "2026-12-08T20:32:04+01:00",
       "quote_type": "last",
-      "value_eur": 1012.85
-    },
-    {
-      "ticker": "ROP",
-      "name": "Roper Technologies",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 2.234,
-      "entry_price": 484.12,
-      "cost_eur": 996.5,
-      "quote_price": 490.44,
-      "quote_at": "2026-12-08T20:23:55+01:00",
-      "quote_type": "last",
-      "value_eur": 1007.95
+      "value_eur": 1014.75
     },
     {
       "ticker": "APP",
@@ -102,12 +93,25 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.6174,
-      "entry_price": 413.2,
+      "entry_price": 413.12,
       "cost_eur": 996.5,
-      "quote_price": 418.18,
-      "quote_at": "2026-12-08T20:24:29+01:00",
+      "quote_price": 419.63,
+      "quote_at": "2026-12-08T20:32:04+01:00",
       "quote_type": "last",
-      "value_eur": 1006.94
+      "value_eur": 1010.62
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 2.234,
+      "entry_price": 484.01,
+      "cost_eur": 996.5,
+      "quote_price": 490.79,
+      "quote_at": "2026-12-08T20:32:04+01:00",
+      "quote_type": "last",
+      "value_eur": 1008.86
     },
     {
       "ticker": "HEI.DE",
@@ -128,12 +132,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 13.0291,
-      "entry_price": 83.01,
+      "entry_price": 82.99,
       "cost_eur": 996.5,
-      "quote_price": 83.54,
-      "quote_at": "2026-12-08T20:24:28+01:00",
+      "quote_price": 83.42,
+      "quote_at": "2026-12-08T20:31:53+01:00",
       "quote_type": "last",
-      "value_eur": 1001.33
+      "value_eur": 1000.08
     },
     {
       "ticker": "ZAL.DE",
@@ -154,12 +158,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 6.198,
-      "entry_price": 174.5,
+      "entry_price": 174.46,
       "cost_eur": 996.5,
-      "quote_price": 171.3,
-      "quote_at": "2026-12-08T20:24:29+01:00",
+      "quote_price": 171.27,
+      "quote_at": "2026-12-08T20:32:04+01:00",
       "quote_type": "last",
-      "value_eur": 976.74
+      "value_eur": 976.75
     },
     {
       "ticker": "EUZ.DE",
