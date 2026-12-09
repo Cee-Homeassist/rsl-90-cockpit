@@ -3,19 +3,19 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-09T15:15:47+01:00",
+  "updated_at": "2026-12-09T16:15:40+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-08T22:00:00+01:00",
     "equity_eur": 10165.53
   },
   "markets": {
-    "NDX": "closed",
+    "NDX": "open",
     "HDAX": "open"
   },
   "usd_eur": {
-    "rate": 0.918864,
-    "at": "2026-12-09T15:15:10+01:00"
+    "rate": 0.918189,
+    "at": "2026-12-09T16:15:11+01:00"
   },
   "history": [
     {
@@ -85,22 +85,13 @@
     {
       "at": "2026-12-09T15:15:47+01:00",
       "equity_eur": 10163.77
+    },
+    {
+      "at": "2026-12-09T16:15:40+01:00",
+      "equity_eur": 10221.17
     }
   ],
   "positions": [
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 1.1168,
-      "entry_price": 968.58,
-      "cost_eur": 996.5,
-      "quote_price": 1060.48,
-      "quote_at": "2026-12-08T22:00:00+01:00",
-      "quote_type": "close",
-      "value_eur": 1088.25
-    },
     {
       "ticker": "MRNA",
       "name": "Moderna",
@@ -109,10 +100,23 @@
       "quantity": 4.4746,
       "entry_price": 241.75,
       "cost_eur": 996.5,
-      "quote_price": 256.68,
-      "quote_at": "2026-12-08T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 1055.35
+      "quote_price": 265.5,
+      "quote_at": "2026-12-09T16:15:07+01:00",
+      "quote_type": "last",
+      "value_eur": 1090.81
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.1168,
+      "entry_price": 968.58,
+      "cost_eur": 996.5,
+      "quote_price": 1061.98,
+      "quote_at": "2026-12-09T16:15:26+01:00",
+      "quote_type": "last",
+      "value_eur": 1088.99
     },
     {
       "ticker": "APP",
@@ -122,10 +126,10 @@
       "quantity": 2.6174,
       "entry_price": 413.28,
       "cost_eur": 996.5,
-      "quote_price": 433.38,
-      "quote_at": "2026-12-08T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 1042.29
+      "quote_price": 436.26,
+      "quote_at": "2026-12-09T16:15:38+01:00",
+      "quote_type": "last",
+      "value_eur": 1048.45
     },
     {
       "ticker": "IDXX",
@@ -135,10 +139,10 @@
       "quantity": 1.5224,
       "entry_price": 710.55,
       "cost_eur": 996.5,
-      "quote_price": 722.32,
-      "quote_at": "2026-12-08T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 1010.44
+      "quote_price": 726.15,
+      "quote_at": "2026-12-09T16:15:19+01:00",
+      "quote_type": "last",
+      "value_eur": 1015.05
     },
     {
       "ticker": "HEI.DE",
@@ -148,10 +152,10 @@
       "quantity": 5.3509,
       "entry_price": 185.95,
       "cost_eur": 996.5,
-      "quote_price": 186.9,
-      "quote_at": "2026-12-09T15:00:16+01:00",
+      "quote_price": 188.25,
+      "quote_at": "2026-12-09T16:00:39+01:00",
       "quote_type": "last",
-      "value_eur": 1000.08
+      "value_eur": 1007.31
     },
     {
       "ticker": "ROP",
@@ -161,23 +165,10 @@
       "quantity": 2.234,
       "entry_price": 484.2,
       "cost_eur": 996.5,
-      "quote_price": 486.53,
-      "quote_at": "2026-12-08T22:00:00+01:00",
-      "quote_type": "close",
-      "value_eur": 998.72
-    },
-    {
-      "ticker": "GEHC",
-      "name": "GE HealthCare",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 13.0291,
-      "entry_price": 83.02,
-      "cost_eur": 996.5,
-      "quote_price": 82.74,
-      "quote_at": "2026-12-08T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 990.56
+      "quote_price": 487.68,
+      "quote_at": "2026-12-09T16:12:45+01:00",
+      "quote_type": "last",
+      "value_eur": 1000.35
     },
     {
       "ticker": "EUZ.DE",
@@ -187,23 +178,10 @@
       "quantity": 62.776,
       "entry_price": 15.85,
       "cost_eur": 996.5,
-      "quote_price": 15.66,
-      "quote_at": "2026-12-09T14:49:00+01:00",
+      "quote_price": 15.75,
+      "quote_at": "2026-12-09T15:57:03+01:00",
       "quote_type": "last",
-      "value_eur": 983.07
-    },
-    {
-      "ticker": "ZAL.DE",
-      "name": "Zalando SE",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 34.1807,
-      "entry_price": 29.11,
-      "cost_eur": 996.5,
-      "quote_price": 28.73,
-      "quote_at": "2026-12-09T14:58:30+01:00",
-      "quote_type": "last",
-      "value_eur": 982.01
+      "value_eur": 988.72
     },
     {
       "ticker": "GILD",
@@ -213,10 +191,36 @@
       "quantity": 6.198,
       "entry_price": 174.54,
       "cost_eur": 996.5,
-      "quote_price": 171.72,
-      "quote_at": "2026-12-08T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 977.97
+      "quote_price": 172.95,
+      "quote_at": "2026-12-09T16:15:35+01:00",
+      "quote_type": "last",
+      "value_eur": 984.25
+    },
+    {
+      "ticker": "ZAL.DE",
+      "name": "Zalando SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 34.1807,
+      "entry_price": 29.11,
+      "cost_eur": 996.5,
+      "quote_price": 28.77,
+      "quote_at": "2026-12-09T15:59:17+01:00",
+      "quote_type": "last",
+      "value_eur": 983.38
+    },
+    {
+      "ticker": "GEHC",
+      "name": "GE HealthCare",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 13.0291,
+      "entry_price": 83.02,
+      "cost_eur": 996.5,
+      "quote_price": 81.82,
+      "quote_at": "2026-12-09T16:15:27+01:00",
+      "quote_type": "last",
+      "value_eur": 978.83
     }
   ]
 }
