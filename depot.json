@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-10T19:15:44+01:00",
+  "updated_at": "2026-12-10T20:15:41+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-09T22:00:00+01:00",
@@ -14,8 +14,8 @@
     "HDAX": "closed"
   },
   "usd_eur": {
-    "rate": 0.926183,
-    "at": "2026-12-10T19:15:08+01:00"
+    "rate": 0.927472,
+    "at": "2026-12-10T20:15:09+01:00"
   },
   "history": [
     {
@@ -157,6 +157,10 @@
     {
       "at": "2026-12-10T19:15:44+01:00",
       "equity_eur": 9970.51
+    },
+    {
+      "at": "2026-12-10T20:15:41+01:00",
+      "equity_eur": 9976.96
     }
   ],
   "positions": [
@@ -166,12 +170,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 1.1168,
-      "entry_price": 961.93,
+      "entry_price": 960.58,
       "cost_eur": 996.5,
-      "quote_price": 1044.59,
-      "quote_at": "2026-12-10T19:15:43+01:00",
+      "quote_price": 1040.77,
+      "quote_at": "2026-12-10T20:15:31+01:00",
       "quote_type": "last",
-      "value_eur": 1080.48
+      "value_eur": 1078.03
     },
     {
       "ticker": "APP",
@@ -179,12 +183,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.6174,
-      "entry_price": 410.44,
+      "entry_price": 409.86,
       "cost_eur": 996.5,
-      "quote_price": 437.0,
-      "quote_at": "2026-12-10T19:15:39+01:00",
+      "quote_price": 438.19,
+      "quote_at": "2026-12-10T20:15:40+01:00",
       "quote_type": "last",
-      "value_eur": 1059.37
+      "value_eur": 1063.73
     },
     {
       "ticker": "IDXX",
@@ -192,12 +196,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 1.5224,
-      "entry_price": 705.67,
+      "entry_price": 704.68,
       "cost_eur": 996.5,
-      "quote_price": 705.33,
-      "quote_at": "2026-12-10T19:15:32+01:00",
+      "quote_price": 707.69,
+      "quote_at": "2026-12-10T20:15:14+01:00",
       "quote_type": "last",
-      "value_eur": 994.53
+      "value_eur": 999.25
     },
     {
       "ticker": "HEI.DE",
@@ -213,30 +217,30 @@
       "value_eur": 989.11
     },
     {
-      "ticker": "ROP",
-      "name": "Roper Technologies",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 2.234,
-      "entry_price": 480.88,
-      "cost_eur": 996.5,
-      "quote_price": 477.5,
-      "quote_at": "2026-12-10T19:15:09+01:00",
-      "quote_type": "last",
-      "value_eur": 987.99
-    },
-    {
       "ticker": "MRNA",
       "name": "Moderna",
       "market": "NDX",
       "currency": "USD",
       "quantity": 4.4746,
-      "entry_price": 240.09,
+      "entry_price": 239.75,
       "cost_eur": 996.5,
-      "quote_price": 235.93,
-      "quote_at": "2026-12-10T19:15:43+01:00",
+      "quote_price": 237.58,
+      "quote_at": "2026-12-10T20:15:35+01:00",
       "quote_type": "last",
-      "value_eur": 977.76
+      "value_eur": 985.97
+    },
+    {
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 2.234,
+      "entry_price": 480.2,
+      "cost_eur": 996.5,
+      "quote_price": 474.49,
+      "quote_at": "2026-12-10T20:15:10+01:00",
+      "quote_type": "last",
+      "value_eur": 983.13
     },
     {
       "ticker": "GILD",
@@ -244,12 +248,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 6.198,
-      "entry_price": 173.33,
+      "entry_price": 173.09,
       "cost_eur": 996.5,
-      "quote_price": 169.66,
-      "quote_at": "2026-12-10T19:15:43+01:00",
+      "quote_price": 169.13,
+      "quote_at": "2026-12-10T20:15:40+01:00",
       "quote_type": "last",
-      "value_eur": 973.93
+      "value_eur": 972.24
     },
     {
       "ticker": "EUZ.DE",
@@ -283,12 +287,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 13.0291,
-      "entry_price": 82.45,
+      "entry_price": 82.34,
       "cost_eur": 996.5,
-      "quote_price": 77.92,
-      "quote_at": "2026-12-10T19:15:44+01:00",
+      "quote_price": 77.66,
+      "quote_at": "2026-12-10T20:15:14+01:00",
       "quote_type": "last",
-      "value_eur": 940.29
+      "value_eur": 938.45
     }
   ]
 }
