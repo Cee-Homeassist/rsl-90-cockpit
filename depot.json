@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-11T18:15:43+01:00",
+  "updated_at": "2026-12-11T19:15:40+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-10T22:00:00+01:00",
@@ -14,8 +14,8 @@
     "HDAX": "closed"
   },
   "usd_eur": {
-    "rate": 0.92687,
-    "at": "2026-12-11T18:15:08+01:00"
+    "rate": 0.927472,
+    "at": "2026-12-11T19:15:09+01:00"
   },
   "history": [
     {
@@ -213,47 +213,38 @@
     {
       "at": "2026-12-11T18:15:43+01:00",
       "equity_eur": 10076.51
+    },
+    {
+      "at": "2026-12-11T19:15:40+01:00",
+      "equity_eur": 10067.79
     }
   ],
   "positions": [
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 1.1168,
-      "entry_price": 961.2,
-      "cost_eur": 996.5,
-      "quote_price": 1051.38,
-      "quote_at": "2026-12-11T18:15:22+01:00",
-      "quote_type": "last",
-      "value_eur": 1088.31
-    },
     {
       "ticker": "APP",
       "name": "AppLovin",
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.6174,
-      "entry_price": 410.13,
+      "entry_price": 409.86,
       "cost_eur": 996.5,
-      "quote_price": 448.3,
-      "quote_at": "2026-12-11T18:15:41+01:00",
+      "quote_price": 450.18,
+      "quote_at": "2026-12-11T19:15:38+01:00",
       "quote_type": "last",
-      "value_eur": 1087.57
+      "value_eur": 1092.84
     },
     {
-      "ticker": "IDXX",
-      "name": "Idexx Laboratories",
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
       "market": "NDX",
       "currency": "USD",
-      "quantity": 1.5224,
-      "entry_price": 705.13,
+      "quantity": 1.1168,
+      "entry_price": 960.58,
       "cost_eur": 996.5,
-      "quote_price": 718.47,
-      "quote_at": "2026-12-11T18:14:58+01:00",
+      "quote_price": 1048.75,
+      "quote_at": "2026-12-11T19:15:39+01:00",
       "quote_type": "last",
-      "value_eur": 1013.81
+      "value_eur": 1086.3
     },
     {
       "ticker": "MRNA",
@@ -261,12 +252,25 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 4.4746,
-      "entry_price": 239.91,
+      "entry_price": 239.76,
       "cost_eur": 996.5,
-      "quote_price": 243.56,
-      "quote_at": "2026-12-11T18:15:35+01:00",
+      "quote_price": 243.57,
+      "quote_at": "2026-12-11T19:15:40+01:00",
       "quote_type": "last",
-      "value_eur": 1010.13
+      "value_eur": 1010.83
+    },
+    {
+      "ticker": "IDXX",
+      "name": "Idexx Laboratories",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.5224,
+      "entry_price": 704.68,
+      "cost_eur": 996.5,
+      "quote_price": 715.32,
+      "quote_at": "2026-12-11T19:14:40+01:00",
+      "quote_type": "last",
+      "value_eur": 1010.02
     },
     {
       "ticker": "HEI.DE",
@@ -287,25 +291,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.234,
-      "entry_price": 480.51,
+      "entry_price": 480.2,
       "cost_eur": 996.5,
-      "quote_price": 470.74,
-      "quote_at": "2026-12-11T18:14:24+01:00",
+      "quote_price": 470.58,
+      "quote_at": "2026-12-11T19:15:06+01:00",
       "quote_type": "last",
-      "value_eur": 974.73
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 6.198,
-      "entry_price": 173.2,
-      "cost_eur": 996.5,
-      "quote_price": 169.57,
-      "quote_at": "2026-12-11T18:15:22+01:00",
-      "quote_type": "last",
-      "value_eur": 974.14
+      "value_eur": 975.03
     },
     {
       "ticker": "EUZ.DE",
@@ -319,6 +310,19 @@
       "quote_at": "2026-12-11T17:35:07+01:00",
       "quote_type": "close",
       "value_eur": 971.14
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 6.198,
+      "entry_price": 173.09,
+      "cost_eur": 996.5,
+      "quote_price": 168.3,
+      "quote_at": "2026-12-11T19:15:36+01:00",
+      "quote_type": "last",
+      "value_eur": 967.47
     },
     {
       "ticker": "ZAL.DE",
@@ -339,12 +343,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 13.0291,
-      "entry_price": 82.39,
+      "entry_price": 82.34,
       "cost_eur": 996.5,
-      "quote_price": 78.98,
-      "quote_at": "2026-12-11T18:15:05+01:00",
+      "quote_price": 78.72,
+      "quote_at": "2026-12-11T19:15:40+01:00",
       "quote_type": "last",
-      "value_eur": 953.78
+      "value_eur": 951.26
     }
   ]
 }
