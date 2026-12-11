@@ -3,19 +3,19 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-11T21:15:37+01:00",
+  "updated_at": "2026-12-11T22:15:50+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-10T22:00:00+01:00",
     "equity_eur": 9905.25
   },
   "markets": {
-    "NDX": "open",
+    "NDX": "closed",
     "HDAX": "closed"
   },
   "usd_eur": {
-    "rate": 0.927042,
-    "at": "2026-12-11T21:15:12+01:00"
+    "rate": 0.92687,
+    "at": "2026-12-11T22:15:50+01:00"
   },
   "history": [
     {
@@ -225,34 +225,42 @@
     {
       "at": "2026-12-11T21:15:37+01:00",
       "equity_eur": 9988.79
+    },
+    {
+      "at": "2026-12-11T22:00:00+01:00",
+      "equity_eur": 9987.61
+    },
+    {
+      "at": "2026-12-11T22:15:50+01:00",
+      "equity_eur": 9987.42
     }
   ],
   "positions": [
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 1.1168,
-      "entry_price": 961.1,
-      "cost_eur": 996.5,
-      "quote_price": 1042.88,
-      "quote_at": "2026-12-11T21:14:23+01:00",
-      "quote_type": "last",
-      "value_eur": 1079.72
-    },
     {
       "ticker": "APP",
       "name": "AppLovin",
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.6174,
-      "entry_price": 410.09,
+      "entry_price": 410.13,
       "cost_eur": 996.5,
-      "quote_price": 444.04,
-      "quote_at": "2026-12-11T21:15:37+01:00",
-      "quote_type": "last",
-      "value_eur": 1077.44
+      "quote_price": 448.53,
+      "quote_at": "2026-12-11T22:00:01+01:00",
+      "quote_type": "close",
+      "value_eur": 1088.13
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.1168,
+      "entry_price": 961.2,
+      "cost_eur": 996.5,
+      "quote_price": 1041.1,
+      "quote_at": "2026-12-11T22:00:01+01:00",
+      "quote_type": "close",
+      "value_eur": 1077.67
     },
     {
       "ticker": "HEI.DE",
@@ -273,12 +281,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 1.5224,
-      "entry_price": 705.05,
+      "entry_price": 705.13,
       "cost_eur": 996.5,
-      "quote_price": 710.12,
-      "quote_at": "2026-12-11T21:14:20+01:00",
-      "quote_type": "last",
-      "value_eur": 1002.21
+      "quote_price": 710.58,
+      "quote_at": "2026-12-11T22:00:00+01:00",
+      "quote_type": "close",
+      "value_eur": 1002.68
     },
     {
       "ticker": "MRNA",
@@ -286,12 +294,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 4.4746,
-      "entry_price": 239.89,
+      "entry_price": 239.91,
       "cost_eur": 996.5,
-      "quote_price": 236.23,
-      "quote_at": "2026-12-11T21:15:37+01:00",
-      "quote_type": "last",
-      "value_eur": 979.92
+      "quote_price": 235.11,
+      "quote_at": "2026-12-11T22:00:01+01:00",
+      "quote_type": "close",
+      "value_eur": 975.09
     },
     {
       "ticker": "EUZ.DE",
@@ -312,12 +320,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.234,
-      "entry_price": 480.47,
+      "entry_price": 480.51,
       "cost_eur": 996.5,
-      "quote_price": 468.62,
-      "quote_at": "2026-12-11T21:14:39+01:00",
-      "quote_type": "last",
-      "value_eur": 970.52
+      "quote_price": 467.47,
+      "quote_at": "2026-12-11T22:00:00+01:00",
+      "quote_type": "close",
+      "value_eur": 967.96
     },
     {
       "ticker": "ZAL.DE",
@@ -338,12 +346,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 6.198,
-      "entry_price": 173.19,
+      "entry_price": 173.2,
       "cost_eur": 996.5,
-      "quote_price": 167.0,
-      "quote_at": "2026-12-11T21:15:28+01:00",
-      "quote_type": "last",
-      "value_eur": 959.55
+      "quote_price": 166.23,
+      "quote_at": "2026-12-11T22:00:02+01:00",
+      "quote_type": "close",
+      "value_eur": 954.95
     },
     {
       "ticker": "GEHC",
@@ -351,12 +359,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 13.0291,
-      "entry_price": 82.38,
+      "entry_price": 82.39,
       "cost_eur": 996.5,
-      "quote_price": 78.27,
-      "quote_at": "2026-12-11T21:15:26+01:00",
-      "quote_type": "last",
-      "value_eur": 945.39
+      "quote_price": 78.41,
+      "quote_at": "2026-12-11T22:00:02+01:00",
+      "quote_type": "close",
+      "value_eur": 946.9
     }
   ]
 }
