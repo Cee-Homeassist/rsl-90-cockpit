@@ -98,6 +98,7 @@
   const de0 = new Intl.NumberFormat('de-DE',{maximumFractionDigits:0});
   const tz = 'Europe/Berlin';
   const day = new Intl.DateTimeFormat('de-DE',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'});
+  const weekdayDate = new Intl.DateTimeFormat('de-DE',{timeZone:tz,weekday:'short',year:'numeric',month:'2-digit',day:'2-digit'});
   const shortDay = new Intl.DateTimeFormat('de-DE',{timeZone:tz,month:'2-digit',day:'2-digit'});
   const hm = new Intl.DateTimeFormat('de-DE',{timeZone:tz,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
   const money = v => de.format(v)+' €';
@@ -208,12 +209,12 @@
   }
   function render() {
     const d=state.data;
-    set('snapshot-time',stamp(d.updated_at));
+    set('snapshot-time',weekdayDate.format(new Date(d.updated_at))+' · '+hm.format(new Date(d.updated_at))+' Uhr');
     set('holdings-asof',formatDate(d.positions_as_of));
     set('value',money(d.total));
     const prev=d.previous_close;
     set('day-perc',prev?sign((d.total/prev.equity_eur-1)*100,pct):'–');
-    set('day-eur',prev?sign(d.total-prev.equity_eur,money)+' zum Schluss vom '+day.format(new Date(prev.at)):'Kein vorheriger Schlussstand');
+    set('day-eur',prev?sign(d.total-prev.equity_eur,money)+' zum Schluss vom '+weekdayDate.format(new Date(prev.at)):'Kein vorheriger Schlussstand');
     tone('day-perc',prev?d.total-prev.equity_eur:0);
     set('total-perc',sign((d.total/d.start_eur-1)*100,pct));
     set('total-eur',sign(d.total-d.start_eur,money)+' seit 01.12.2026');
@@ -277,5 +278,5 @@
   }
 })();
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66e458b3f11d3b8',t:'MTc5Njc1OTEzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66e458b3f11d3b8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66e458b3f11d3b8',t:'MTc5Njc1OTEzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66e458b3f11d3b8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a69b98da5b803807',t:'MTc5NzIzNDQxMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a69b98da5b803807',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
