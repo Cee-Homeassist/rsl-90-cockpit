@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-14T16:15:46+01:00",
+  "updated_at": "2026-12-14T17:15:48+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-11T22:00:00+01:00",
@@ -15,7 +15,7 @@
   },
   "usd_eur": {
     "rate": 0.93006,
-    "at": "2026-12-14T16:15:42+01:00"
+    "at": "2026-12-14T17:15:44+01:00"
   },
   "history": [
     {
@@ -265,6 +265,10 @@
     {
       "at": "2026-12-14T16:15:46+01:00",
       "equity_eur": 9911.84
+    },
+    {
+      "at": "2026-12-14T17:15:48+01:00",
+      "equity_eur": 9885.17
     }
   ],
   "positions": [
@@ -276,10 +280,10 @@
       "quantity": 1.1168,
       "entry_price": 958.82,
       "cost_eur": 996.5,
-      "quote_price": 1035.03,
-      "quote_at": "2026-12-14T16:15:14+01:00",
+      "quote_price": 1038.38,
+      "quote_at": "2026-12-14T17:15:46+01:00",
       "quote_type": "last",
-      "value_eur": 1075.08
+      "value_eur": 1078.56
     },
     {
       "ticker": "APP",
@@ -289,10 +293,10 @@
       "quantity": 2.6174,
       "entry_price": 409.12,
       "cost_eur": 996.5,
-      "quote_price": 439.49,
-      "quote_at": "2026-12-14T16:15:43+01:00",
+      "quote_price": 437.23,
+      "quote_at": "2026-12-14T17:15:48+01:00",
       "quote_type": "last",
-      "value_eur": 1069.87
+      "value_eur": 1064.37
     },
     {
       "ticker": "IDXX",
@@ -302,10 +306,10 @@
       "quantity": 1.5224,
       "entry_price": 703.39,
       "cost_eur": 996.5,
-      "quote_price": 697.98,
-      "quote_at": "2026-12-14T16:15:04+01:00",
+      "quote_price": 696.81,
+      "quote_at": "2026-12-14T17:15:39+01:00",
       "quote_type": "last",
-      "value_eur": 988.29
+      "value_eur": 986.63
     },
     {
       "ticker": "HEI.DE",
@@ -315,10 +319,10 @@
       "quantity": 5.3509,
       "entry_price": 185.95,
       "cost_eur": 996.5,
-      "quote_price": 183.6,
-      "quote_at": "2026-12-14T16:00:30+01:00",
+      "quote_price": 183.9,
+      "quote_at": "2026-12-14T17:00:36+01:00",
       "quote_type": "last",
-      "value_eur": 982.43
+      "value_eur": 984.03
     },
     {
       "ticker": "EUZ.DE",
@@ -328,23 +332,10 @@
       "quantity": 62.776,
       "entry_price": 15.85,
       "cost_eur": 996.5,
-      "quote_price": 15.62,
-      "quote_at": "2026-12-14T16:00:17+01:00",
+      "quote_price": 15.6,
+      "quote_at": "2026-12-14T16:59:20+01:00",
       "quote_type": "last",
-      "value_eur": 980.56
-    },
-    {
-      "ticker": "ROP",
-      "name": "Roper Technologies",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 2.234,
-      "entry_price": 479.33,
-      "cost_eur": 996.5,
-      "quote_price": 467.47,
-      "quote_at": "2026-12-14T16:15:25+01:00",
-      "quote_type": "last",
-      "value_eur": 971.29
+      "value_eur": 979.31
     },
     {
       "ticker": "MRNA",
@@ -354,23 +345,23 @@
       "quantity": 4.4746,
       "entry_price": 239.32,
       "cost_eur": 996.5,
-      "quote_price": 232.44,
-      "quote_at": "2026-12-14T16:15:46+01:00",
+      "quote_price": 234.37,
+      "quote_at": "2026-12-14T17:15:40+01:00",
       "quote_type": "last",
-      "value_eur": 967.33
+      "value_eur": 975.37
     },
     {
-      "ticker": "ZAL.DE",
-      "name": "Zalando SE",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 34.1807,
-      "entry_price": 29.11,
+      "ticker": "ROP",
+      "name": "Roper Technologies",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 2.234,
+      "entry_price": 479.33,
       "cost_eur": 996.5,
-      "quote_price": 28.05,
-      "quote_at": "2026-12-14T16:00:00+01:00",
+      "quote_price": 467.92,
+      "quote_at": "2026-12-14T17:15:48+01:00",
       "quote_type": "last",
-      "value_eur": 958.77
+      "value_eur": 972.22
     },
     {
       "ticker": "GEHC",
@@ -380,10 +371,23 @@
       "quantity": 13.0291,
       "entry_price": 82.19,
       "cost_eur": 996.5,
-      "quote_price": 78.58,
-      "quote_at": "2026-12-14T16:15:38+01:00",
+      "quote_price": 77.88,
+      "quote_at": "2026-12-14T17:15:48+01:00",
       "quote_type": "last",
-      "value_eur": 952.22
+      "value_eur": 943.74
+    },
+    {
+      "ticker": "ZAL.DE",
+      "name": "Zalando SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 34.1807,
+      "entry_price": 29.11,
+      "cost_eur": 996.5,
+      "quote_price": 27.52,
+      "quote_at": "2026-12-14T17:00:38+01:00",
+      "quote_type": "last",
+      "value_eur": 940.65
     },
     {
       "ticker": "GILD",
@@ -393,10 +397,10 @@
       "quantity": 6.198,
       "entry_price": 172.77,
       "cost_eur": 996.5,
-      "quote_price": 161.5,
-      "quote_at": "2026-12-14T16:15:45+01:00",
+      "quote_price": 160.51,
+      "quote_at": "2026-12-14T17:15:48+01:00",
       "quote_type": "last",
-      "value_eur": 930.97
+      "value_eur": 925.26
     }
   ]
 }
