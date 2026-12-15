@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-15T11:15:33+01:00",
+  "updated_at": "2026-12-15T12:15:37+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-14T22:00:00+01:00",
@@ -15,7 +15,7 @@
   },
   "usd_eur": {
     "rate": 0.930839,
-    "at": "2026-12-15T11:14:41+01:00"
+    "at": "2026-12-15T12:15:37+01:00"
   },
   "history": [
     {
@@ -305,6 +305,10 @@
     {
       "at": "2026-12-15T11:15:33+01:00",
       "equity_eur": 9737.81
+    },
+    {
+      "at": "2026-12-15T12:15:37+01:00",
+      "equity_eur": 9735.14
     }
   ],
   "positions": [
@@ -335,6 +339,19 @@
       "value_eur": 1052.34
     },
     {
+      "ticker": "EUZ.DE",
+      "name": "Eckert & Ziegler SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 62.776,
+      "entry_price": 15.85,
+      "cost_eur": 996.5,
+      "quote_price": 15.64,
+      "quote_at": "2026-12-15T11:55:35+01:00",
+      "quote_type": "last",
+      "value_eur": 981.82
+    },
+    {
       "ticker": "IDXX",
       "name": "Idexx Laboratories",
       "market": "NDX",
@@ -346,19 +363,6 @@
       "quote_at": "2026-12-14T22:00:01+01:00",
       "quote_type": "close",
       "value_eur": 981.39
-    },
-    {
-      "ticker": "EUZ.DE",
-      "name": "Eckert & Ziegler SE",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 62.776,
-      "entry_price": 15.85,
-      "cost_eur": 996.5,
-      "quote_price": 15.62,
-      "quote_at": "2026-12-15T10:54:52+01:00",
-      "quote_type": "last",
-      "value_eur": 980.56
     },
     {
       "ticker": "ROP",
@@ -394,23 +398,10 @@
       "quantity": 34.1807,
       "entry_price": 29.11,
       "cost_eur": 996.5,
-      "quote_price": 27.4,
-      "quote_at": "2026-12-15T11:00:24+01:00",
+      "quote_price": 27.52,
+      "quote_at": "2026-12-15T12:00:20+01:00",
       "quote_type": "last",
-      "value_eur": 936.55
-    },
-    {
-      "ticker": "HEI.DE",
-      "name": "Heidelberg Materials AG",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 5.3509,
-      "entry_price": 185.95,
-      "cost_eur": 996.5,
-      "quote_price": 174.0,
-      "quote_at": "2026-12-15T11:00:18+01:00",
-      "quote_type": "last",
-      "value_eur": 931.06
+      "value_eur": 940.65
     },
     {
       "ticker": "GEHC",
@@ -424,6 +415,19 @@
       "quote_at": "2026-12-14T22:00:00+01:00",
       "quote_type": "close",
       "value_eur": 928.28
+    },
+    {
+      "ticker": "HEI.DE",
+      "name": "Heidelberg Materials AG",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 5.3509,
+      "entry_price": 185.95,
+      "cost_eur": 996.5,
+      "quote_price": 172.5,
+      "quote_at": "2026-12-15T12:00:36+01:00",
+      "quote_type": "last",
+      "value_eur": 923.03
     },
     {
       "ticker": "GILD",
