@@ -3,19 +3,19 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-16T14:15:36+01:00",
+  "updated_at": "2026-12-16T15:15:37+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-15T22:00:00+01:00",
-    "equity_eur": 9563.45
+    "equity_eur": 9568.05
   },
   "markets": {
     "NDX": "closed",
     "HDAX": "open"
   },
   "usd_eur": {
-    "rate": 0.933794,
-    "at": "2026-12-16T14:14:45+01:00"
+    "rate": 0.93423,
+    "at": "2026-12-16T15:15:37+01:00"
   },
   "history": [
     {
@@ -348,7 +348,7 @@
     },
     {
       "at": "2026-12-15T22:00:00+01:00",
-      "equity_eur": 9563.45
+      "equity_eur": 9568.05
     },
     {
       "at": "2026-12-15T22:15:36+01:00",
@@ -377,6 +377,10 @@
     {
       "at": "2026-12-16T14:15:36+01:00",
       "equity_eur": 9578.48
+    },
+    {
+      "at": "2026-12-16T15:15:37+01:00",
+      "equity_eur": 9579.2
     }
   ],
   "positions": [
@@ -391,7 +395,7 @@
       "quote_price": 432.54,
       "quote_at": "2026-12-15T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1057.18
+      "value_eur": 1057.67
     },
     {
       "ticker": "REGN",
@@ -404,7 +408,7 @@
       "quote_price": 1010.46,
       "quote_at": "2026-12-15T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1053.77
+      "value_eur": 1054.26
     },
     {
       "ticker": "EUZ.DE",
@@ -414,10 +418,10 @@
       "quantity": 62.776,
       "entry_price": 15.85,
       "cost_eur": 996.5,
-      "quote_price": 15.7,
-      "quote_at": "2026-12-16T13:56:30+01:00",
+      "quote_price": 15.69,
+      "quote_at": "2026-12-16T14:59:39+01:00",
       "quote_type": "last",
-      "value_eur": 985.58
+      "value_eur": 984.96
     },
     {
       "ticker": "IDXX",
@@ -430,7 +434,7 @@
       "quote_price": 690.55,
       "quote_at": "2026-12-15T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 981.69
+      "value_eur": 982.15
     },
     {
       "ticker": "ROP",
@@ -443,7 +447,7 @@
       "quote_price": 446.61,
       "quote_at": "2026-12-15T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 931.67
+      "value_eur": 932.11
     },
     {
       "ticker": "GEHC",
@@ -456,7 +460,7 @@
       "quote_price": 75.92,
       "quote_at": "2026-12-15T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 923.68
+      "value_eur": 924.11
     },
     {
       "ticker": "MRNA",
@@ -469,7 +473,7 @@
       "quote_price": 218.63,
       "quote_at": "2026-12-15T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 913.51
+      "value_eur": 913.94
     },
     {
       "ticker": "ZAL.DE",
@@ -479,10 +483,23 @@
       "quantity": 34.1807,
       "entry_price": 29.11,
       "cost_eur": 996.5,
-      "quote_price": 26.57,
-      "quote_at": "2026-12-16T14:00:27+01:00",
+      "quote_price": 26.46,
+      "quote_at": "2026-12-16T15:00:24+01:00",
       "quote_type": "last",
-      "value_eur": 908.18
+      "value_eur": 904.42
+    },
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 6.23,
+      "entry_price": 171.58,
+      "cost_eur": 996.5,
+      "quote_price": 154.43,
+      "quote_at": "2026-12-15T22:00:01+01:00",
+      "quote_type": "close",
+      "value_eur": 898.82
     },
     {
       "ticker": "HEI.DE",
@@ -492,23 +509,10 @@
       "quantity": 5.3509,
       "entry_price": 185.95,
       "cost_eur": 996.5,
-      "quote_price": 167.15,
-      "quote_at": "2026-12-16T14:00:30+01:00",
+      "quote_price": 166.65,
+      "quote_at": "2026-12-16T15:00:26+01:00",
       "quote_type": "last",
-      "value_eur": 894.4
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 6.198,
-      "entry_price": 172.47,
-      "cost_eur": 996.5,
-      "quote_price": 154.43,
-      "quote_at": "2026-12-15T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 893.79
+      "value_eur": 891.73
     }
   ]
 }
