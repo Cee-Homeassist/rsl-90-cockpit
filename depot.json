@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-18T13:15:37+01:00",
+  "updated_at": "2026-12-18T14:15:38+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-17T22:00:00+01:00",
@@ -14,8 +14,8 @@
     "HDAX": "open"
   },
   "usd_eur": {
-    "rate": 0.933184,
-    "at": "2026-12-18T13:15:37+01:00"
+    "rate": 0.93362,
+    "at": "2026-12-18T14:15:38+01:00"
   },
   "history": [
     {
@@ -493,6 +493,10 @@
     {
       "at": "2026-12-18T13:15:37+01:00",
       "equity_eur": 9768.87
+    },
+    {
+      "at": "2026-12-18T14:15:38+01:00",
+      "equity_eur": 9760.44
     }
   ],
   "positions": [
@@ -507,7 +511,7 @@
       "quote_price": 450.08,
       "quote_at": "2026-12-17T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1099.33
+      "value_eur": 1099.84
     },
     {
       "ticker": "REGN",
@@ -520,7 +524,7 @@
       "quote_price": 1023.72,
       "quote_at": "2026-12-17T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1066.9
+      "value_eur": 1067.4
     },
     {
       "ticker": "EUZ.DE",
@@ -530,10 +534,10 @@
       "quantity": 62.776,
       "entry_price": 15.85,
       "cost_eur": 996.5,
-      "quote_price": 16.6,
-      "quote_at": "2026-12-18T12:58:00+01:00",
+      "quote_price": 16.48,
+      "quote_at": "2026-12-18T14:00:12+01:00",
       "quote_type": "last",
-      "value_eur": 1042.08
+      "value_eur": 1034.55
     },
     {
       "ticker": "MRNA",
@@ -546,7 +550,7 @@
       "quote_price": 242.05,
       "quote_at": "2026-12-17T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1010.71
+      "value_eur": 1011.18
     },
     {
       "ticker": "IDXX",
@@ -559,7 +563,7 @@
       "quote_price": 706.9,
       "quote_at": "2026-12-17T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1004.28
+      "value_eur": 1004.75
     },
     {
       "ticker": "GEHC",
@@ -572,7 +576,7 @@
       "quote_price": 76.73,
       "quote_at": "2026-12-17T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 932.93
+      "value_eur": 933.36
     },
     {
       "ticker": "ROP",
@@ -585,7 +589,7 @@
       "quote_price": 445.42,
       "quote_at": "2026-12-17T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 928.58
+      "value_eur": 929.02
     },
     {
       "ticker": "GILD",
@@ -598,7 +602,7 @@
       "quote_price": 154.56,
       "quote_at": "2026-12-17T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 898.57
+      "value_eur": 898.99
     },
     {
       "ticker": "ZAL.DE",
@@ -608,10 +612,10 @@
       "quantity": 34.1807,
       "entry_price": 29.11,
       "cost_eur": 996.5,
-      "quote_price": 25.64,
-      "quote_at": "2026-12-18T13:00:00+01:00",
+      "quote_price": 25.55,
+      "quote_at": "2026-12-18T14:00:27+01:00",
       "quote_type": "last",
-      "value_eur": 876.39
+      "value_eur": 873.32
     },
     {
       "ticker": "HEI.DE",
@@ -621,10 +625,10 @@
       "quantity": 5.3509,
       "entry_price": 185.95,
       "cost_eur": 996.5,
-      "quote_price": 163.35,
-      "quote_at": "2026-12-18T13:00:00+01:00",
+      "quote_price": 163.15,
+      "quote_at": "2026-12-18T13:57:59+01:00",
       "quote_type": "last",
-      "value_eur": 874.07
+      "value_eur": 873.0
     }
   ]
 }
