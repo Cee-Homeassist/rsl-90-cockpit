@@ -1,9 +1,76 @@
 {
   "schema": 1,
+  "monthly_preview": {
+    "status": "ok",
+    "reason": null,
+    "as_of": "2026-12-18",
+    "changes": [
+      {
+        "type": "sell",
+        "ticker": "GEHC",
+        "name": "GE HealthCare",
+        "reason": "RSL-Puffer >20 (Rang 51)"
+      },
+      {
+        "type": "sell",
+        "ticker": "GILD",
+        "name": "Gilead Sciences",
+        "reason": "RSL-Puffer >20 (Rang 81)"
+      },
+      {
+        "type": "sell",
+        "ticker": "HEI.DE",
+        "name": "Heidelberg Materials AG",
+        "reason": "SMA200-Bruch"
+      },
+      {
+        "type": "sell",
+        "ticker": "ROP",
+        "name": "Roper Technologies",
+        "reason": "RSL-Puffer >20 (Rang 42)"
+      },
+      {
+        "type": "sell",
+        "ticker": "ZAL.DE",
+        "name": "Zalando SE",
+        "reason": "RSL-Puffer >20 (Rang 60)"
+      },
+      {
+        "type": "buy",
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "reason": "Monats-Nachrücker"
+      },
+      {
+        "type": "buy",
+        "ticker": "EVD.DE",
+        "name": "CTS Eventim AG & Co. KGaA",
+        "reason": "Monats-Nachrücker"
+      },
+      {
+        "type": "buy",
+        "ticker": "MPWR",
+        "name": "Monolithic Power Systems",
+        "reason": "Monats-Nachrücker"
+      },
+      {
+        "type": "buy",
+        "ticker": "CSCO",
+        "name": "Cisco",
+        "reason": "Monats-Nachrücker"
+      },
+      {
+        "type": "buy",
+        "ticker": "LEG.DE",
+        "name": "LEG Immobilien SE",
+        "reason": "Monats-Nachrücker"
+      }
+    ]
+  },
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-18T18:15:49+01:00",
+  "updated_at": "2026-12-18T19:03:00+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-17T22:00:00+01:00",
@@ -14,8 +81,8 @@
     "HDAX": "closed"
   },
   "usd_eur": {
-    "rate": 0.935541,
-    "at": "2026-12-18T18:15:44+01:00"
+    "rate": 0.935191,
+    "at": "2026-12-18T19:02:45+01:00"
   },
   "history": [
     {
@@ -513,6 +580,10 @@
     {
       "at": "2026-12-18T18:15:49+01:00",
       "equity_eur": 9962.42
+    },
+    {
+      "at": "2026-12-18T19:03:00+01:00",
+      "equity_eur": 9957.34
     }
   ],
   "positions": [
@@ -522,12 +593,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.6174,
-      "entry_price": 406.36,
+      "entry_price": 406.5,
       "cost_eur": 996.5,
-      "quote_price": 478.92,
-      "quote_at": "2026-12-18T18:15:39+01:00",
+      "quote_price": 482.45,
+      "quote_at": "2026-12-18T19:02:59+01:00",
       "quote_type": "last",
-      "value_eur": 1172.72
+      "value_eur": 1180.93
     },
     {
       "ticker": "REGN",
@@ -535,12 +606,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 1.1168,
-      "entry_price": 952.37,
+      "entry_price": 952.68,
       "cost_eur": 996.5,
-      "quote_price": 1028.28,
-      "quote_at": "2026-12-18T18:14:18+01:00",
+      "quote_price": 1030.31,
+      "quote_at": "2026-12-18T19:01:11+01:00",
       "quote_type": "last",
-      "value_eur": 1074.36
+      "value_eur": 1076.08
     },
     {
       "ticker": "EUZ.DE",
@@ -561,12 +632,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 4.4746,
-      "entry_price": 237.7,
+      "entry_price": 237.77,
       "cost_eur": 996.5,
-      "quote_price": 245.6,
-      "quote_at": "2026-12-18T18:15:49+01:00",
+      "quote_price": 245.47,
+      "quote_at": "2026-12-18T19:03:00+01:00",
       "quote_type": "last",
-      "value_eur": 1028.12
+      "value_eur": 1027.2
     },
     {
       "ticker": "IDXX",
@@ -574,12 +645,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 1.5224,
-      "entry_price": 698.66,
+      "entry_price": 698.88,
       "cost_eur": 996.5,
-      "quote_price": 719.83,
-      "quote_at": "2026-12-18T18:12:39+01:00",
+      "quote_price": 716.48,
+      "quote_at": "2026-12-18T19:00:01+01:00",
       "quote_type": "last",
-      "value_eur": 1025.23
+      "value_eur": 1020.08
     },
     {
       "ticker": "GEHC",
@@ -587,12 +658,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 13.0291,
-      "entry_price": 81.64,
+      "entry_price": 81.66,
       "cost_eur": 996.5,
-      "quote_price": 78.76,
-      "quote_at": "2026-12-18T18:15:32+01:00",
+      "quote_price": 78.4,
+      "quote_at": "2026-12-18T19:03:00+01:00",
       "quote_type": "last",
-      "value_eur": 960.03
+      "value_eur": 955.28
     },
     {
       "ticker": "ROP",
@@ -600,12 +671,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 2.234,
-      "entry_price": 476.1,
+      "entry_price": 476.25,
       "cost_eur": 996.5,
-      "quote_price": 456.69,
-      "quote_at": "2026-12-18T18:14:38+01:00",
+      "quote_price": 454.04,
+      "quote_at": "2026-12-18T19:02:52+01:00",
       "quote_type": "last",
-      "value_eur": 954.48
+      "value_eur": 948.59
     },
     {
       "ticker": "GILD",
@@ -613,12 +684,12 @@
       "market": "NDX",
       "currency": "USD",
       "quantity": 6.23,
-      "entry_price": 170.72,
+      "entry_price": 170.78,
       "cost_eur": 996.5,
-      "quote_price": 155.43,
-      "quote_at": "2026-12-18T18:15:49+01:00",
+      "quote_price": 155.78,
+      "quote_at": "2026-12-18T19:02:49+01:00",
       "quote_type": "last",
-      "value_eur": 905.91
+      "value_eur": 907.61
     },
     {
       "ticker": "ZAL.DE",

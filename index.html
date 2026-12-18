@@ -84,6 +84,12 @@
     <p class="empty-positions" id="no-positions">Noch kein Modellbestand veröffentlicht.</p>
     <div class="explain"><span>¹ Kaufkurs in Börsenwährung. Wert und Gewinn/Verlust in EUR inkl. Währungsumrechnung; G/V berücksichtigt Kaufgebühren.</span><span>Kurszeit in deutscher Zeit; Kurse können verzögert sein.</span></div>
   </section>
+  <section class="card c-pad" aria-labelledby="monthly-title" style="margin-bottom:13px;">
+    <div class="c-head"><div><h2 id="monthly-title">📅 Vorschau nächster Monatscheck</h2><p id="monthly-asof">Wartet auf Daten</p></div></div>
+    <p style="font-size:12px;color:#6e561e;background:#fff8e9;border:1px solid #f1dfb6;border-radius:8px;padding:10px 12px;margin:10px 0;">Unverbindliche Momentaufnahme auf Basis der letzten abgeschlossenen Kurse. Bis zum Monatscheck können sich Kurse, Bestand und Vorschläge ändern. Keine Order.</p>
+    <div id="monthly-changes" style="font-size:13px;line-height:1.55;color:#334155;">Vorschau noch nicht verfügbar.</div>
+    <p style="font-size:12px;color:#8a3434;margin:10px 0 0;">Tägliche Trailing-Stops können den Bestand bereits vor dem Monatscheck verändern.</p>
+  </section>
   <footer class="data-caution"><span><strong>Stundenupdate:</strong> bewertet den Modellbestand und löst keine Order aus.</span><span><strong>Stop-Prüfung:</strong> separat um 23:00 Uhr.</span></footer>
 </main>
 <script>
@@ -207,8 +213,26 @@
     }).join('');
     enableGroup('market-controls','market',state.market);
   }
+  function renderMonthly(d) {
+    const v=d.monthly_preview, target=$('monthly-changes');
+    if(!v || !['ok','unavailable'].includes(v.status) || !dateOnly(v.as_of)) {
+      set('monthly-asof','Noch kein gültiger Berechnungsstand');
+      target.textContent='Vorschau noch nicht verfügbar.'; return;
+    }
+    set('monthly-asof','Signalstand: '+formatDate(v.as_of)+' · auf Basis abgeschlossener Tageskurse');
+    if(v.status!=='ok') { target.textContent='Vorschau derzeit nicht verfügbar: '+String(v.reason||'Datenlage unklar'); return; }
+    if(!Array.isArray(v.changes)) {target.textContent='Vorschau noch nicht verfügbar.';return;}
+    const groups=[['sell','🔴 Verkäufe'],['buy','🟢 Käufe'],['trim','🟠 Teilverkäufe'],['topup','🔵 Aufstockungen']];
+    const sections=groups.map(([kind,title])=>{
+      const items=v.changes.filter(x=>x && x.type===kind && typeof x.ticker==='string');
+      if(!items.length)return '';
+      return `<div style="margin:10px 0"><strong>${title}</strong>${items.map(x=>`<div style="padding:3px 0 0 8px"><b>${esc(x.ticker)}</b> · ${esc(x.name||x.ticker)}${x.reason?' – '+esc(x.reason):''}</div>`).join('')}</div>`;
+    }).filter(Boolean);
+    target.innerHTML=sections.length?sections.join(''):'Nach aktuellem Stand keine Änderungen vorgesehen.';
+  }
   function render() {
     const d=state.data;
+    renderMonthly(d);
     set('snapshot-time',weekdayDate.format(new Date(d.updated_at))+' · '+hm.format(new Date(d.updated_at))+' Uhr');
     set('holdings-asof',formatDate(d.positions_as_of));
     set('value',money(d.total));
@@ -278,5 +302,5 @@
   }
 })();
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66e458b3f11d3b8',t:'MTc5Njc1OTEzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66e458b3f11d3b8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6a43e50eb7a530f',t:'MTc5NzMyNTA3NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6a43e50eb7a530f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66e458b3f11d3b8',t:'MTc5Njc1OTEzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66e458b3f11d3b8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
