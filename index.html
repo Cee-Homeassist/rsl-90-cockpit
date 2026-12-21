@@ -28,6 +28,8 @@
 @media(prefers-reduced-motion:no-preference){.demo-time,.seg button{transition:background-color .12s}}
 [hidden]{display:none!important}button:disabled{opacity:.62;cursor:default}.hero-tools{min-width:155px}.refresh{display:inline-flex;align-items:center;gap:7px;background:#d9ecff;color:#133256;border:1px solid #d9ecff;border-radius:7px;padding:6px 11px;font-size:12px;font-weight:730;margin-top:5px}.refresh:not(:disabled):hover{background:#fff}.demo-badge.ready{color:#0c6449;background:#e4f5ee;border-color:#b9e2d4}.feed-note{border:1px solid #e4d1ad;background:#fff9ed;color:#734912;border-radius:9px;margin-bottom:13px;padding:9px 13px;font-size:12px}.feed-note.warning{background:#fff4e1;color:#704310}.empty-positions{color:var(--muted);font-size:12px;border-top:1px solid var(--edge);padding:13px 15px}.chart-empty{height:205px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:12.5px;margin:5px 0 0;border-top:1px dashed #dbe5f0;background:repeating-linear-gradient(to bottom,transparent,transparent 40px,#edf2f8 40px,#edf2f8 41px)}
 @media(max-width:490px){.chart-empty{height:175px}.hero-tools{min-width:0}}
+.sale-preview{display:block;color:#a6373d;font-size:10.5px;line-height:1.35;margin-top:3px;white-space:normal;overflow-wrap:anywhere}@media(max-width:490px){.sale-preview{font-size:9px}}
+.sort-head{border:0;background:transparent;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;padding:2px 0;white-space:nowrap}.sort-head:focus-visible,#mobile-sort-dir:focus-visible,#mobile-sort-key:focus-visible{outline:2px solid #286fb4;outline-offset:2px}.sort-arrow{color:#50749c}.mobile-sort{display:none;padding:5px 10px 9px;gap:7px;align-items:center;color:#60748d;font-size:11px}.mobile-sort select,.mobile-sort button{font:inherit;color:#244b75;background:#f3f7fc;border:1px solid #cadbed;border-radius:6px;padding:5px;max-width:50%}@media(max-width:490px){.mobile-sort{display:flex;flex-wrap:wrap}.sort-head{font-size:inherit}.sort-arrow{font-size:8px}}
 </style>
 </head>
 <body>
@@ -78,11 +80,12 @@
     <div class="c-head hold-head"><div><h2 id="hold-title">Aktueller Depotbestand</h2><p>Stand der Bestände: <span id="holdings-asof">–</span> · <span id="filter-count">Wartet auf Daten</span></p></div>
       <div class="seg filter-nav" id="market-controls" role="group" aria-label="Bestand nach Markt filtern"><button type="button" data-market="all" aria-pressed="true" disabled>Alle</button><button type="button" data-market="us" aria-pressed="false" disabled>Nasdaq-100</button><button type="button" data-market="de" aria-pressed="false" disabled>HDAX</button></div>
     </div>
+    <div class="mobile-sort"><label for="mobile-sort-key">Sortieren nach</label><select id="mobile-sort-key"><option value="value">Wert (EUR)</option><option value="ticker">Position</option><option value="quantity">Stück</option><option value="entry_price">Kaufkurs</option><option value="quote_price">Letzter Kurs</option><option value="pnl">G/V in EUR</option><option value="weight">Gewicht</option></select><button type="button" id="mobile-sort-dir" aria-label="Sortierrichtung umkehren">Absteigend ↓</button></div>
     <div class="t-outer"><table aria-label="Offene Positionen im Systemdepot"><thead>
-      <tr><th scope="col">Position</th><th scope="col" class="qty-col">Stück</th><th scope="col" class="entry-col">Kaufkurs¹</th><th scope="col">Letzter Kurs</th><th scope="col">Wert<span class="hide-tiny"> (EUR)</span><small class="tiny-pnl">/ G/V</small></th><th class="pnl-col" scope="col">G/V <span class="hide-small">seit Kauf</span></th><th scope="col" class="weight-col">Gewicht</th></tr>
+      <tr><th scope="col" data-sort-column="ticker"><button class="sort-head" type="button" data-sort="ticker">Position <span class="sort-arrow" aria-hidden="true">↕</span></button></th><th scope="col" class="qty-col" data-sort-column="quantity"><button class="sort-head" type="button" data-sort="quantity">Stück <span class="sort-arrow" aria-hidden="true">↕</span></button></th><th scope="col" class="entry-col" data-sort-column="entry_price"><button class="sort-head" type="button" data-sort="entry_price" title="Numerisch in jeweiliger Börsenwährung">Kaufkurs¹ <span class="sort-arrow" aria-hidden="true">↕</span></button></th><th scope="col" data-sort-column="quote_price"><button class="sort-head" type="button" data-sort="quote_price" title="Numerisch in jeweiliger Börsenwährung">Letzter Kurs <span class="sort-arrow" aria-hidden="true">↕</span></button></th><th scope="col" data-sort-column="value"><button class="sort-head" type="button" data-sort="value">Wert<span class="hide-tiny"> (EUR)</span><small class="tiny-pnl">/ G/V</small> <span class="sort-arrow" aria-hidden="true">↓</span></button></th><th class="pnl-col" scope="col" data-sort-column="pnl"><button class="sort-head" type="button" data-sort="pnl">G/V <span class="hide-small">seit Kauf</span> <span class="sort-arrow" aria-hidden="true">↕</span></button></th><th scope="col" class="weight-col" data-sort-column="weight"><button class="sort-head" type="button" data-sort="weight">Gewicht <span class="sort-arrow" aria-hidden="true">↕</span></button></th></tr>
     </thead><tbody id="positions"></tbody></table></div>
     <p class="empty-positions" id="no-positions">Noch kein Modellbestand veröffentlicht.</p>
-    <div class="explain"><span>¹ Kaufkurs in Börsenwährung. Wert und Gewinn/Verlust in EUR inkl. Währungsumrechnung; G/V berücksichtigt Kaufgebühren.</span><span>Kurszeit in deutscher Zeit; Kurse können verzögert sein.</span></div>
+    <div class="explain"><span>¹ Kaufkurs in Börsenwährung. Wert und Gewinn/Verlust in EUR inkl. Währungsumrechnung; G/V berücksichtigt Kaufgebühren.</span><span>Kurszeit in deutscher Zeit; Kurse können verzögert sein. Kurse werden beim Sortieren numerisch in ihrer jeweiligen Börsenwährung verglichen.</span></div>
   </section>
   <section class="card c-pad" aria-labelledby="monthly-title" style="margin-bottom:13px;">
     <div class="c-head"><div><h2 id="monthly-title">📅 Vorschau nächster Monatscheck</h2><p id="monthly-asof">Wartet auf Daten</p></div></div>
@@ -98,7 +101,7 @@
   // Das öffentliche Dashboard liest ausschließlich die freigegebene Depotdatei neben index.html.
   const $ = id => document.getElementById(id);
   const set = (id, text) => { $(id).textContent = text; };
-  const state = {data:null, range:'start', market:'all', loading:false};
+  const state = {data:null, range:'start', market:'all', loading:false, sortKey:'value', sortDir:'desc'};
   const de = new Intl.NumberFormat('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2});
   const de4 = new Intl.NumberFormat('de-DE',{minimumFractionDigits:4,maximumFractionDigits:4});
   const de0 = new Intl.NumberFormat('de-DE',{maximumFractionDigits:0});
@@ -198,9 +201,41 @@
     svg.setAttribute('aria-label',`Depotverlauf ${short?'am letzten dargestellten Handelstag':'seit 01.12.2026'}. Letzter Wert ${money(d.total)}.`);
     svg.innerHTML=`<defs><linearGradient id="depot-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#82afe3" stop-opacity=".39"/><stop offset="100%" stop-color="#e6effa" stop-opacity=".18"/></linearGradient></defs>${hgrid}${span?`<path d="${line} L${lastX} ${bottom} H${left}Z" fill="url(#depot-fill)"/><path d="${line}" fill="none" stroke="#286fb4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`:''}<circle cx="${lastX}" cy="${lastY}" r="4.5" fill="#276db1" stroke="#fff" stroke-width="1.2"><title>${stamp(d.updated_at)}: ${money(d.total)}</title></circle>${labels}`;
   }
+  const sortNames={ticker:'Position',quantity:'Stück',entry_price:'Kaufkurs',quote_price:'Letzter Kurs',value:'Wert in EUR',pnl:'Gewinn oder Verlust in EUR',weight:'Gewicht'};
+  function updateSortControls(){
+    for(const th of document.querySelectorAll('th[data-sort-column]')){
+      const k=th.dataset.sortColumn,active=k===state.sortKey,b=th.querySelector('button'),arrow=th.querySelector('.sort-arrow');
+      if(active)th.setAttribute('aria-sort',state.sortDir==='asc'?'ascending':'descending');else th.removeAttribute('aria-sort');
+      arrow.textContent=active?(state.sortDir==='asc'?'↑':'↓'):'↕';
+      b.setAttribute('aria-label',sortNames[k]+(active?(state.sortDir==='asc'?', aufsteigend':', absteigend'):'')+'; sortieren');
+    }
+    $('mobile-sort-key').value=state.sortKey;
+    $('mobile-sort-dir').textContent=state.sortDir==='asc'?'Aufsteigend ↑':'Absteigend ↓';
+  }
+  function chooseSort(key){
+    if(!Object.prototype.hasOwnProperty.call(sortNames,key))return;
+    if(state.sortKey===key)state.sortDir=state.sortDir==='asc'?'desc':'asc';
+    else {state.sortKey=key;state.sortDir=key==='ticker'?'asc':'desc';}
+    if(state.data)renderPositions();else updateSortControls();
+  }
   function renderPositions() {
     const {positions,total}=state.data;
-    const filtered=positions.filter(p=>state.market==='all' || (state.market==='us'?'NDX':'HDAX')===p.market).sort((a,b)=>b.value_eur-a.value_eur);
+    // Nur eine gültige Monatsvorschau liefert Vormerkungen; keine Stop-Signale,
+    // Teilverkäufe oder veraltete Ersatzdaten als vollständigen Verkauf ausgeben.
+    const preview=state.data.monthly_preview;
+    const saleByTicker=new Map();
+    if(preview && preview.status==='ok' && dateOnly(preview.as_of) && Array.isArray(preview.changes)) {
+      for(const change of preview.changes) {
+        if(change && change.type==='sell' && typeof change.ticker==='string' && change.ticker.trim()) {
+          const ticker=change.ticker.trim().toUpperCase();
+          const reason=typeof change.reason==='string'?change.reason.trim():'';
+          if(!saleByTicker.has(ticker))saleByTicker.set(ticker,reason);
+        }
+      }
+    }
+    const sortValue=p=>({ticker:p.ticker,quantity:p.quantity,entry_price:p.entry_price,quote_price:p.quote_price,value:p.value_eur,pnl:p.pnl,weight:p.value_eur/total})[state.sortKey];
+    const collator=new Intl.Collator('de',{numeric:true,sensitivity:'base'});
+    const filtered=positions.filter(p=>state.market==='all' || (state.market==='us'?'NDX':'HDAX')===p.market).sort((a,b)=>{const av=sortValue(a),bv=sortValue(b);const delta=state.sortKey==='ticker'?collator.compare(String(av),String(bv)):Number(av)-Number(bv);return (state.sortDir==='asc'?delta:-delta)||collator.compare(a.ticker,b.ticker)});
     set('filter-count',`${filtered.length} von ${positions.length} Titeln`);
     $('no-positions').hidden=filtered.length>0;
     set('no-positions',positions.length?'In diesem Markt sind keine offenen Positionen.':'Im aktuellen Systemdepot sind keine Aktienpositionen offen.');
@@ -208,10 +243,13 @@
       const color=p.pnl>0?'pos':p.pnl<0?'neg':'';
       const weight=p.value_eur/total*100, when=new Date(p.quote_at);
       const qWhen=day.format(when)===day.format(new Date(state.data.updated_at))?hm.format(when)+' Uhr':shortDay.format(when)+' · '+hm.format(when);
+      const key=p.ticker.trim().toUpperCase(), flagged=saleByTicker.has(key), reason=saleByTicker.get(key);
+      const previewLabel=flagged?`<span class="sale-preview">● Vorläufiger Verkauf${reason?' · '+esc(reason):''}</span>`:'';
       const quoteCaption=quoteLabels[p.quote_type]+' '+qWhen;
-      return `<tr><td><div class="symbol-row"><span class="symbol">${esc(p.ticker)}</span><span class="region ${p.market==='HDAX'?'de':''}">${p.market}</span></div><span class="ticker-name" title="${esc(p.name)}">${esc(p.name)}</span><span class="subdata mobile-qty">${de4.format(p.quantity)} Stk. · ${pct(weight)}</span></td><td class="qty-col">${de4.format(p.quantity)}</td><td class="entry-col">${price(p.entry_price,p.currency)}</td><td><strong>${price(p.quote_price,p.currency)}</strong><span class="subdata" title="${stamp(p.quote_at)}">${quoteCaption}</span></td><td><strong>${money(p.value_eur)}</strong><span class="tiny-pnl ${color}">${sign(p.pnl,money)}</span></td><td class="pnl-col"><strong class="${color}">${sign(p.pnl,money)}</strong><span class="subdata ${color}">${sign(p.pnl/p.cost_eur*100,pct)}</span></td><td class="weight-col"><div class="w-line">${pct(weight)}<span class="mini-progress" aria-hidden="true" style="--weight:${Math.min(100,weight*6)}%"><i></i></span></div></td></tr>`;
+      return `<tr><td><div class="symbol-row"><span class="symbol">${esc(p.ticker)}</span><span class="region ${p.market==='HDAX'?'de':''}">${p.market}</span></div><span class="ticker-name" title="${esc(p.name)}">${esc(p.name)}</span>${previewLabel}<span class="subdata mobile-qty">${de4.format(p.quantity)} Stk. · ${pct(weight)}</span></td><td class="qty-col">${de4.format(p.quantity)}</td><td class="entry-col">${price(p.entry_price,p.currency)}</td><td><strong>${price(p.quote_price,p.currency)}</strong><span class="subdata" title="${stamp(p.quote_at)}">${quoteCaption}</span></td><td><strong>${money(p.value_eur)}</strong><span class="tiny-pnl ${color}">${sign(p.pnl,money)}</span></td><td class="pnl-col"><strong class="${color}">${sign(p.pnl,money)}</strong><span class="subdata ${color}">${sign(p.pnl/p.cost_eur*100,pct)}</span></td><td class="weight-col"><div class="w-line">${pct(weight)}<span class="mini-progress" aria-hidden="true" style="--weight:${Math.min(100,weight*6)}%"><i></i></span></div></td></tr>`;
     }).join('');
     enableGroup('market-controls','market',state.market);
+    updateSortControls();
   }
   function renderMonthly(d) {
     const v=d.monthly_preview, target=$('monthly-changes');
@@ -287,6 +325,10 @@
       $('refresh').disabled=false;
     }
   }
+  for(const b of document.querySelectorAll('button[data-sort]'))b.addEventListener('click',()=>chooseSort(b.dataset.sort));
+  $('mobile-sort-key').addEventListener('change',e=>{const key=e.target.value;if(key!==state.sortKey)chooseSort(key)});
+  $('mobile-sort-dir').addEventListener('click',()=>chooseSort(state.sortKey));
+  updateSortControls();
   for (const [group,key,action] of [['range-controls','range',drawChart],['market-controls','market',renderPositions]]) {
     for (const b of $(group).querySelectorAll('button')) b.addEventListener('click',()=>{
       if (!state.data) return;
@@ -302,5 +344,5 @@
   }
 })();
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66e458b3f11d3b8',t:'MTc5Njc1OTEzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66e458b3f11d3b8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d61f77ac1c9f5e',t:'MTc5Nzg0ODA5OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d61f77ac1c9f5e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66e458b3f11d3b8',t:'MTc5Njc1OTEzOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66e458b3f11d3b8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d6f3336833f85f',t:'MTc5Nzg1Njc3MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d6f3336833f85f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
