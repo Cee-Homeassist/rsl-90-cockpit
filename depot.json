@@ -70,7 +70,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-21T12:15:39+01:00",
+  "updated_at": "2026-12-21T13:15:40+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-18T22:00:00+01:00",
@@ -82,7 +82,7 @@
   },
   "usd_eur": {
     "rate": 0.933794,
-    "at": "2026-12-21T12:15:09+01:00"
+    "at": "2026-12-21T13:15:10+01:00"
   },
   "history": [
     {
@@ -628,6 +628,10 @@
     {
       "at": "2026-12-21T12:15:39+01:00",
       "equity_eur": 9964.67
+    },
+    {
+      "at": "2026-12-21T13:15:40+01:00",
+      "equity_eur": 9963.98
     }
   ],
   "positions": [
@@ -665,10 +669,10 @@
       "quantity": 62.7760237257317,
       "entry_price": 15.85,
       "cost_eur": 996.4975,
-      "quote_price": 16.85,
-      "quote_at": "2026-12-21T11:58:58+01:00",
+      "quote_price": 16.89,
+      "quote_at": "2026-12-21T13:00:00+01:00",
       "quote_type": "last",
-      "value_eur": 1057.78
+      "value_eur": 1060.29
     },
     {
       "ticker": "IDXX",
@@ -743,10 +747,10 @@
       "quantity": 34.18069320294608,
       "entry_price": 29.11,
       "cost_eur": 996.4975,
-      "quote_price": 26.05,
-      "quote_at": "2026-12-21T12:00:00+01:00",
+      "quote_price": 25.98,
+      "quote_at": "2026-12-21T12:59:59+01:00",
       "quote_type": "last",
-      "value_eur": 890.41
+      "value_eur": 888.01
     },
     {
       "ticker": "HEI.DE",
@@ -756,10 +760,10 @@
       "quantity": 5.350900867596954,
       "entry_price": 185.95,
       "cost_eur": 996.4975,
-      "quote_price": 164.55,
-      "quote_at": "2026-12-21T11:59:47+01:00",
+      "quote_price": 164.4,
+      "quote_at": "2026-12-21T12:59:55+01:00",
       "quote_type": "last",
-      "value_eur": 880.49
+      "value_eur": 879.69
     }
   ]
 }
