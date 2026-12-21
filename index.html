@@ -31,6 +31,7 @@
 .sale-preview{display:block;color:#a6373d;font-size:10.5px;line-height:1.35;margin-top:3px;white-space:normal;overflow-wrap:anywhere}@media(max-width:490px){.sale-preview{font-size:9px}}
 .sort-head{border:0;background:transparent;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;padding:2px 0;white-space:nowrap}.sort-head:focus-visible,#mobile-sort-dir:focus-visible,#mobile-sort-key:focus-visible{outline:2px solid #286fb4;outline-offset:2px}.sort-arrow{color:#50749c}.mobile-sort{display:none;padding:5px 10px 9px;gap:7px;align-items:center;color:#60748d;font-size:11px}.mobile-sort select,.mobile-sort button{font:inherit;color:#244b75;background:#f3f7fc;border:1px solid #cadbed;border-radius:6px;padding:5px;max-width:50%}@media(max-width:490px){.mobile-sort{display:flex;flex-wrap:wrap}.sort-head{font-size:inherit}.sort-arrow{font-size:8px}}
 .stop-flag{display:block;color:#8d5a06;font-size:10.5px;line-height:1.35;margin-top:3px;white-space:normal;overflow-wrap:anywhere;font-weight:700}.stop-flag.confirmed{color:#a6373d}.stop-box{background:#fff8e9;border-left:4px solid #d5911c;border-radius:7px;padding:10px 12px;margin-top:9px;color:#735316}.stop-box.confirmed{background:#fff2f1;border-color:#c84249;color:#913a3b}.stop-box.unavailable{background:#f4f6f9;border-color:#9babc0;color:#53677d}.stop-explain{font-size:11px;color:#71849a;line-height:1.5;margin:10px 0 0}@media(max-width:490px){.stop-flag{font-size:9px}}
+@media(min-width:1101px){.kpis{grid-template-columns:1.13fr repeat(5,minmax(0,1fr));gap:9px}.kpi .k-value{font-size:clamp(18px,2vw,25px)}}@media(min-width:721px) and (max-width:1100px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}.kpi.primary{background:#142e4b;border-color:#142e4b;color:white}.kpi.primary .k-label,.kpi.primary .k-sub{color:#c6d7e8}.extra-metrics{margin-bottom:13px}.extra-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}.extra-tile{background:#f6f9fc;border:1px solid #e6edf5;border-radius:9px;padding:11px;min-width:0}.extra-label{font-size:10px;color:#61758c;text-transform:uppercase;letter-spacing:.035em;font-weight:750}.extra-value{display:block;font-size:18px;font-weight:750;margin:3px 0}.extra-note{display:block;font-size:10.5px;color:#667b92}.metric-info{margin-top:11px;border-top:1px solid #e8eef5;padding-top:9px}.metric-info summary{color:#2b6296;cursor:pointer;font-size:11px;font-weight:750}.metric-info p,.metric-note{font-size:11px;color:#667b92;line-height:1.55;margin-top:7px}.matrix-scroll{overflow-x:auto;margin-top:10px}.metric-matrix{width:100%;min-width:820px;table-layout:auto!important;border-collapse:separate;border-spacing:4px;text-align:center}.metric-matrix th,.metric-matrix td,.metric-matrix td:first-child,.metric-matrix td:last-child{padding:9px 5px;text-align:center;border:0;white-space:nowrap;font-size:11px}.metric-matrix th{background:transparent;color:#667c94}.metric-matrix td{border-radius:6px}.metric-matrix .matrix-year{background:#eef3f9;color:#314c6a;font-weight:750}.metric-matrix .matrix-empty{background:#f5f8fb;color:#a0afbe}.metric-matrix .matrix-pos{background:#e2f4e9;color:#087650;font-weight:750}.metric-matrix .matrix-neg{background:#fbe9e9;color:#a73d46;font-weight:750}.metric-matrix .matrix-zero{background:#f0f4f8;color:#586d83}.matrix-card{margin-bottom:13px}.metrics-warning{margin-top:10px;padding:9px 11px;border-radius:7px;background:#fff8e9;color:#725619;font-size:11px;line-height:1.5}@media(max-width:720px){.extra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -57,6 +58,8 @@
     <article class="card kpi primary"><p class="k-label">Depotwert in EUR</p><strong class="k-value" id="value">–</strong><small class="k-sub" id="value-copy">Marktwert der Aktien + Cash</small></article>
     <article class="card kpi"><p class="k-label">Zum Vortag</p><strong class="k-value" id="day-perc">–</strong><small class="k-sub" id="day-eur">Zum vorherigen Schlussstand</small></article>
     <article class="card kpi"><p class="k-label">Seit Start</p><strong class="k-value" id="total-perc">–</strong><small class="k-sub" id="total-eur">Seit 01.12.2026</small></article>
+    <article class="card kpi"><p class="k-label">Aktueller DD</p><strong class="k-value" id="metric-current-dd">–</strong><small class="k-sub">Vom Hoch · Tagesstände + aktuell</small></article>
+    <article class="card kpi"><p class="k-label">Maximaler DD</p><strong class="k-value" id="metric-max-dd">–</strong><small class="k-sub">Seit Start · Tagesstände + aktuell</small></article>
     <article class="card kpi"><p class="k-label">Cash</p><strong class="k-value" id="cash-value">–</strong><small class="k-sub" id="cash-perc">Anteil am Depot</small></article>
   </section>
   <div class="grid">
@@ -77,6 +80,7 @@
       <p id="fx" class="mix-foot"><strong>EUR/USD:</strong> Noch kein Kursstand</p>
     </section>
   </div>
+  <section class="card c-pad extra-metrics" aria-labelledby="extra-title"><div class="c-head"><div><h2 id="extra-title">Kennzahlen auf einen Blick</h2><p>Modellwerte seit Depotstart</p></div></div><div class="extra-grid"><div class="extra-tile"><span class="extra-label">Höchststand</span><strong class="extra-value" id="metric-peak">–</strong><span class="extra-note">Tagesstände + aktuell</span></div><div class="extra-tile"><span class="extra-label">Bester Monat</span><strong class="extra-value" id="metric-best">–</strong><span class="extra-note" id="metric-best-note">Wartet auf Daten</span></div><div class="extra-tile"><span class="extra-label">Schwächster Monat</span><strong class="extra-value" id="metric-worst">–</strong><span class="extra-note" id="metric-worst-note">Wartet auf Daten</span></div><div class="extra-tile"><span class="extra-label">Investitionsquote</span><strong class="extra-value" id="metric-invest">–</strong><span class="extra-note">Aktuelle Aktienwerte / Depotwert</span></div></div><p id="metrics-unavailable" class="metrics-warning" hidden>Einige Kennzahlen sind derzeit nicht verfügbar, weil die benötigte Tageshistorie fehlt oder nicht aktuell ist.</p><details class="metric-info"><summary>Berechnung &amp; weitere Kennzahlen</summary><p>Höchststand und Drawdowns verwenden modellierte Tages-Schlussstände seit Depotstart und den zuletzt angezeigten Depotwert. Zwischenzeitliche historische Tageshöchst- und -tiefststände werden nicht vollständig erfasst. Bester und schwächster Monat berücksichtigen nur abgeschlossene Monate.</p><p>Volatilität und Sharpe Ratio werden hier noch nicht berechnet; ihre gewünschte Mindestlaufzeit ist nicht festgelegt. Alle Angaben sind Modellwerte, keine Brokerdaten.</p></details></section>
   <section class="card holdings" aria-labelledby="hold-title">
     <div class="c-head hold-head"><div><h2 id="hold-title">Aktueller Depotbestand</h2><p>Stand der Bestände: <span id="holdings-asof">–</span> · <span id="filter-count">Wartet auf Daten</span></p></div>
       <div class="seg filter-nav" id="market-controls" role="group" aria-label="Bestand nach Markt filtern"><button type="button" data-market="all" aria-pressed="true" disabled>Alle</button><button type="button" data-market="us" aria-pressed="false" disabled>Nasdaq-100</button><button type="button" data-market="de" aria-pressed="false" disabled>HDAX</button></div>
@@ -99,6 +103,7 @@
     <div id="monthly-changes" style="font-size:13px;line-height:1.55;color:#334155;">Vorschau noch nicht verfügbar.</div>
     <p style="font-size:12px;color:#8a3434;margin:10px 0 0;">Tägliche Trailing-Stops können den Bestand bereits vor dem Monatscheck verändern.</p>
   </section>
+  <section class="card c-pad matrix-card" aria-labelledby="matrix-title"><div class="c-head"><div><h2 id="matrix-title">Renditematrix</h2><p>Monatliche Modellrenditen in EUR · seit 01.12.2026</p></div></div><div id="return-matrix" class="metric-note">Wartet auf Daten.</div><p class="metric-note">* Laufender Monat bzw. laufendes Jahr bis zum angezeigten Depotstand; noch nicht endgültig. Jahresrenditen sind verkettet. Auf dem Handy seitlich wischen.</p></section>
   <footer class="data-caution"><span><strong>Stundenupdate:</strong> bewertet den Modellbestand und löst keine Order aus.</span><span><strong>Stop-Prüfung:</strong> separat um 23:00 Uhr.</span></footer>
 </main>
 <script>
@@ -306,8 +311,53 @@
     }).filter(Boolean);
     target.innerHTML=sections.length?sections.join(''):'Nach aktuellem Stand keine Änderungen vorgesehen.';
   }
+  function metricModel(d){
+    const stats=d.statistics;if(!stats||stats.status!=='ok'||!Array.isArray(stats.daily_equity)||!stats.daily_equity.length)return null;
+    const daily=stats.daily_equity;let last='';
+    for(const x of daily){if(!x||!dateOnly(x.date)||x.date<=last||!positive(x.value_eur))return null;last=x.date}
+    if(daily[0].date!==d.start_date||!positive(d.total))return null;
+    const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(d.updated_at));
+    const val=k=>parts.find(x=>x.type===k)?.value, currentMonth=val('year')+'-'+val('month');
+    if(!/^\d{4}-\d{2}$/.test(currentMonth)||last.slice(0,7)>currentMonth)return null;
+    let high=d.start_eur,worst=0;
+    for(const p of daily){high=Math.max(high,p.value_eur);worst=Math.min(worst,(p.value_eur/high-1)*100)}
+    high=Math.max(high,d.total);let currentDD=(d.total/high-1)*100;worst=Math.min(worst,currentDD);
+    const monthEnd=new Map();for(const p of daily)monthEnd.set(p.date.slice(0,7),p.value_eur);
+    const first=d.start_date.slice(0,7),records=[];let year=Number(first.slice(0,4)),month=Number(first.slice(5,7)),base=d.start_eur;
+    for(let count=0;count<1200;count++){
+      const key=String(year)+'-'+String(month).padStart(2,'0');if(key>currentMonth)break;
+      const current=key===currentMonth,end=current?d.total:monthEnd.get(key);
+      if(!positive(end))return null;
+      records.push({key,year,month,ret:(end/base-1)*100,base,end,current});base=end;
+      if(++month===13){year++;month=1}
+    }
+    if(!records.length||records[records.length-1].key!==currentMonth)return null;
+    const closed=records.filter(x=>!x.current);
+    let best=null,worstMonth=null;
+    for(const r of closed){if(!best||r.ret>best.ret)best=r;if(!worstMonth||r.ret<worstMonth.ret)worstMonth=r}
+    return {high,worst,currentDD,records,best,worstMonth};
+  }
+  function renderMetrics(d){
+    const m=metricModel(d),posPct=x=>Math.abs(x)<1e-9?'0,00 %':sign(x,pct),monthName=k=>k.slice(5)+'.'+k.slice(0,4);
+    set('metric-current-dd',m?posPct(m.currentDD):'–');set('metric-max-dd',m?posPct(m.worst):'–');
+    tone('metric-current-dd',m?m.currentDD:0);tone('metric-max-dd',m?m.worst:0);
+    set('metric-peak',m?money(m.high):'–');
+    set('metric-best',m&&m.best?posPct(m.best.ret):'–');set('metric-worst',m&&m.worstMonth?posPct(m.worstMonth.ret):'–');
+    set('metric-best-note',m&&m.best?'Abgeschlossen · '+monthName(m.best.key):m?'Noch kein abgeschlossener Monat':'Historie nicht verfügbar');
+    set('metric-worst-note',m&&m.worstMonth?'Abgeschlossen · '+monthName(m.worstMonth.key):m?'Noch kein abgeschlossener Monat':'Historie nicht verfügbar');
+    set('metric-invest',pct((d.total-d.cash_eur)/d.total*100));
+    $('metrics-unavailable').hidden=!!m;
+    const target=$('return-matrix');
+    if(!m){target.textContent='Renditematrix derzeit nicht verfügbar: Tageshistorie noch nicht vollständig oder nicht aktuell.';return}
+    const years=[...new Set(m.records.map(r=>r.year))].reverse(),names=['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
+    const cell=(x,star)=>{const tone=x>1e-9?'matrix-pos':x< -1e-9?'matrix-neg':'matrix-zero';return `<td class="${tone}">${x>0?'+':''}${pct(x)}${star?'*':''}</td>`};
+    const head='<thead><tr><th>Jahr</th>'+names.map(x=>'<th>'+x+'</th>').join('')+'<th>Jahr</th></tr></thead>';
+    const rows=years.map(y=>{const rr=m.records.filter(x=>x.year===y);let cells='';for(let n=1;n<=12;n++){const r=rr.find(x=>x.month===n);cells+=r?cell(r.ret,r.current):'<td class="matrix-empty">–</td>'}const first=rr[0],end=rr[rr.length-1];return '<tr><td class="matrix-year">'+y+'</td>'+cells+cell((end.end/first.base-1)*100,end.current)+'</tr>'}).join('');
+    target.innerHTML='<div class="matrix-scroll"><table class="metric-matrix" aria-label="Monatliche und jährliche Renditen in EUR">'+head+'<tbody>'+rows+'</tbody></table></div>';
+  }
   function render() {
     const d=state.data;
+    renderMetrics(d);
     renderMonthly(d);
     renderStopSection(d);
     set('snapshot-time',weekdayDate.format(new Date(d.updated_at))+' · '+hm.format(new Date(d.updated_at))+' Uhr');
