@@ -62,7 +62,7 @@
       },
       {
         "date": "2026-12-21",
-        "value_eur": 10019.54
+        "value_eur": 10015.62
       }
     ]
   },
@@ -104,7 +104,7 @@
         "type": "sell",
         "ticker": "ZAL.DE",
         "name": "Zalando SE",
-        "reason": "RSL-Puffer >20 (Rang 74)"
+        "reason": "RSL-Puffer >20 (Rang 76)"
       },
       {
         "type": "buy",
@@ -114,14 +114,14 @@
       },
       {
         "type": "buy",
-        "ticker": "CSCO",
-        "name": "Cisco",
+        "ticker": "EVD.DE",
+        "name": "CTS Eventim AG & Co. KGaA",
         "reason": "Monats-Nachrücker"
       },
       {
         "type": "buy",
-        "ticker": "EVD.DE",
-        "name": "CTS Eventim AG & Co. KGaA",
+        "ticker": "CSCO",
+        "name": "Cisco",
         "reason": "Monats-Nachrücker"
       },
       {
@@ -141,19 +141,19 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-22T09:15:37+01:00",
+  "updated_at": "2026-12-22T10:15:44+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-21T22:00:00+01:00",
-    "equity_eur": 10019.54
+    "equity_eur": 10015.62
   },
   "markets": {
     "NDX": "closed",
     "HDAX": "open"
   },
   "usd_eur": {
-    "rate": 0.934492,
-    "at": "2026-12-22T09:15:09+01:00"
+    "rate": 0.93301,
+    "at": "2026-12-22T10:15:11+01:00"
   },
   "history": [
     {
@@ -742,7 +742,7 @@
     },
     {
       "at": "2026-12-21T22:00:00+01:00",
-      "equity_eur": 10019.54
+      "equity_eur": 10015.62
     },
     {
       "at": "2026-12-21T22:15:40+01:00",
@@ -755,6 +755,10 @@
     {
       "at": "2026-12-22T09:15:37+01:00",
       "equity_eur": 10025.13
+    },
+    {
+      "at": "2026-12-22T10:15:44+01:00",
+      "equity_eur": 10026.61
     }
   ],
   "positions": [
@@ -769,7 +773,7 @@
       "quote_price": 496.16,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1213.56
+      "value_eur": 1211.63
     },
     {
       "ticker": "REGN",
@@ -782,7 +786,7 @@
       "quote_price": 1029.86,
       "quote_at": "2026-12-21T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1074.81
+      "value_eur": 1073.1
     },
     {
       "ticker": "EUZ.DE",
@@ -792,10 +796,10 @@
       "quantity": 62.7760237257317,
       "entry_price": 15.85,
       "cost_eur": 996.4975,
-      "quote_price": 16.92,
-      "quote_at": "2026-12-22T09:00:06+01:00",
+      "quote_price": 17.0,
+      "quote_at": "2026-12-22T09:57:34+01:00",
       "quote_type": "last",
-      "value_eur": 1062.17
+      "value_eur": 1067.19
     },
     {
       "ticker": "MRNA",
@@ -808,7 +812,7 @@
       "quote_price": 245.66,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1027.22
+      "value_eur": 1025.59
     },
     {
       "ticker": "IDXX",
@@ -821,7 +825,7 @@
       "quote_price": 719.28,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1023.27
+      "value_eur": 1021.65
     },
     {
       "ticker": "GEHC",
@@ -834,7 +838,7 @@
       "quote_price": 77.82,
       "quote_at": "2026-12-21T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 947.51
+      "value_eur": 946.0
     },
     {
       "ticker": "ROP",
@@ -847,7 +851,20 @@
       "quote_price": 450.68,
       "quote_at": "2026-12-21T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 940.87
+      "value_eur": 939.38
+    },
+    {
+      "ticker": "ZAL.DE",
+      "name": "Zalando SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 34.18069320294608,
+      "entry_price": 29.11,
+      "cost_eur": 996.4975,
+      "quote_price": 26.56,
+      "quote_at": "2026-12-22T10:00:15+01:00",
+      "quote_type": "last",
+      "value_eur": 907.84
     },
     {
       "ticker": "GILD",
@@ -860,20 +877,7 @@
       "quote_price": 155.66,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 906.23
-    },
-    {
-      "ticker": "ZAL.DE",
-      "name": "Zalando SE",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 34.18069320294608,
-      "entry_price": 29.11,
-      "cost_eur": 996.4975,
-      "quote_price": 26.34,
-      "quote_at": "2026-12-22T09:00:38+01:00",
-      "quote_type": "last",
-      "value_eur": 900.32
+      "value_eur": 904.8
     },
     {
       "ticker": "HEI.DE",
@@ -883,10 +887,10 @@
       "quantity": 5.350900867596954,
       "entry_price": 185.95,
       "cost_eur": 996.4975,
-      "quote_price": 167.1,
-      "quote_at": "2026-12-22T09:00:32+01:00",
+      "quote_price": 167.15,
+      "quote_at": "2026-12-22T10:00:11+01:00",
       "quote_type": "last",
-      "value_eur": 894.14
+      "value_eur": 894.4
     }
   ]
 }
