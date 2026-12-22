@@ -141,7 +141,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-22T10:15:44+01:00",
+  "updated_at": "2026-12-22T11:15:40+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-21T22:00:00+01:00",
@@ -153,7 +153,7 @@
   },
   "usd_eur": {
     "rate": 0.93301,
-    "at": "2026-12-22T10:15:11+01:00"
+    "at": "2026-12-22T11:15:07+01:00"
   },
   "history": [
     {
@@ -759,6 +759,10 @@
     {
       "at": "2026-12-22T10:15:44+01:00",
       "equity_eur": 10026.61
+    },
+    {
+      "at": "2026-12-22T11:15:40+01:00",
+      "equity_eur": 10019.6
     }
   ],
   "positions": [
@@ -796,10 +800,10 @@
       "quantity": 62.7760237257317,
       "entry_price": 15.85,
       "cost_eur": 996.4975,
-      "quote_price": 17.0,
-      "quote_at": "2026-12-22T09:57:34+01:00",
+      "quote_price": 17.07,
+      "quote_at": "2026-12-22T10:59:31+01:00",
       "quote_type": "last",
-      "value_eur": 1067.19
+      "value_eur": 1071.59
     },
     {
       "ticker": "MRNA",
@@ -854,19 +858,6 @@
       "value_eur": 939.38
     },
     {
-      "ticker": "ZAL.DE",
-      "name": "Zalando SE",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 34.18069320294608,
-      "entry_price": 29.11,
-      "cost_eur": 996.4975,
-      "quote_price": 26.56,
-      "quote_at": "2026-12-22T10:00:15+01:00",
-      "quote_type": "last",
-      "value_eur": 907.84
-    },
-    {
       "ticker": "GILD",
       "name": "Gilead Sciences",
       "market": "NDX",
@@ -887,10 +878,23 @@
       "quantity": 5.350900867596954,
       "entry_price": 185.95,
       "cost_eur": 996.4975,
-      "quote_price": 167.15,
-      "quote_at": "2026-12-22T10:00:11+01:00",
+      "quote_price": 167.7,
+      "quote_at": "2026-12-22T11:00:20+01:00",
       "quote_type": "last",
-      "value_eur": 894.4
+      "value_eur": 897.35
+    },
+    {
+      "ticker": "ZAL.DE",
+      "name": "Zalando SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 34.18069320294608,
+      "entry_price": 29.11,
+      "cost_eur": 996.4975,
+      "quote_price": 26.14,
+      "quote_at": "2026-12-22T11:00:36+01:00",
+      "quote_type": "last",
+      "value_eur": 893.48
     }
   ]
 }
