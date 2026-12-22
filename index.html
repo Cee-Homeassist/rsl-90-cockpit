@@ -32,6 +32,7 @@
 .sort-head{border:0;background:transparent;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;padding:2px 0;white-space:nowrap}.sort-head:focus-visible,#mobile-sort-dir:focus-visible,#mobile-sort-key:focus-visible{outline:2px solid #286fb4;outline-offset:2px}.sort-arrow{color:#50749c}.mobile-sort{display:none;padding:5px 10px 9px;gap:7px;align-items:center;color:#60748d;font-size:11px}.mobile-sort select,.mobile-sort button{font:inherit;color:#244b75;background:#f3f7fc;border:1px solid #cadbed;border-radius:6px;padding:5px;max-width:50%}@media(max-width:490px){.mobile-sort{display:flex;flex-wrap:wrap}.sort-head{font-size:inherit}.sort-arrow{font-size:8px}}
 .stop-flag{display:block;color:#8d5a06;font-size:10.5px;line-height:1.35;margin-top:3px;white-space:normal;overflow-wrap:anywhere;font-weight:700}.stop-flag.confirmed{color:#a6373d}.stop-box{background:#fff8e9;border-left:4px solid #d5911c;border-radius:7px;padding:10px 12px;margin-top:9px;color:#735316}.stop-box.confirmed{background:#fff2f1;border-color:#c84249;color:#913a3b}.stop-box.unavailable{background:#f4f6f9;border-color:#9babc0;color:#53677d}.stop-explain{font-size:11px;color:#71849a;line-height:1.5;margin:10px 0 0}@media(max-width:490px){.stop-flag{font-size:9px}}
 @media(min-width:1101px){.kpis{grid-template-columns:1.13fr repeat(5,minmax(0,1fr));gap:9px}.kpi .k-value{font-size:clamp(18px,2vw,25px)}}@media(min-width:721px) and (max-width:1100px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}.kpi.primary{background:#142e4b;border-color:#142e4b;color:white}.kpi.primary .k-label,.kpi.primary .k-sub{color:#c6d7e8}.extra-metrics{margin-bottom:13px}.extra-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}.extra-tile{background:#f6f9fc;border:1px solid #e6edf5;border-radius:9px;padding:11px;min-width:0}.extra-label{font-size:10px;color:#61758c;text-transform:uppercase;letter-spacing:.035em;font-weight:750}.extra-value{display:block;font-size:18px;font-weight:750;margin:3px 0}.extra-note{display:block;font-size:10.5px;color:#667b92}.metric-info{margin-top:11px;border-top:1px solid #e8eef5;padding-top:9px}.metric-info summary{color:#2b6296;cursor:pointer;font-size:11px;font-weight:750}.metric-info p,.metric-note{font-size:11px;color:#667b92;line-height:1.55;margin-top:7px}.matrix-scroll{overflow-x:auto;margin-top:10px}.metric-matrix{width:100%;min-width:820px;table-layout:auto!important;border-collapse:separate;border-spacing:4px;text-align:center}.metric-matrix th,.metric-matrix td,.metric-matrix td:first-child,.metric-matrix td:last-child{padding:9px 5px;text-align:center;border:0;white-space:nowrap;font-size:11px}.metric-matrix th{background:transparent;color:#667c94}.metric-matrix td{border-radius:6px}.metric-matrix .matrix-year{background:#eef3f9;color:#314c6a;font-weight:750}.metric-matrix .matrix-empty{background:#f5f8fb;color:#a0afbe}.metric-matrix .matrix-pos{background:#e2f4e9;color:#087650;font-weight:750}.metric-matrix .matrix-neg{background:#fbe9e9;color:#a73d46;font-weight:750}.metric-matrix .matrix-zero{background:#f0f4f8;color:#586d83}.matrix-card{margin-bottom:13px}.metrics-warning{margin-top:10px;padding:9px 11px;border-radius:7px;background:#fff8e9;color:#725619;font-size:11px;line-height:1.5}@media(max-width:720px){.extra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stop-overnight-note{font-size:11px;line-height:1.5;color:#536b83;margin:0 2px 10px;padding:7px 10px;background:#eef4fa;border-radius:7px}.stop-overnight-note[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -54,13 +55,14 @@
   </div>
   <p id="feed-note" class="feed-note" role="status"><strong>Seite eingerichtet.</strong> Depotwerte erscheinen nach dem ersten Datenlauf.</p>
   <noscript><p class="no-js">Zum Anzeigen des Depotstands bitte JavaScript aktivieren.</p></noscript>
+  <p id="stop-overnight-note" class="stop-overnight-note" hidden></p>
   <section class="kpis" aria-label="Depot in Zahlen" aria-live="polite">
     <article class="card kpi primary"><p class="k-label">Depotwert in EUR</p><strong class="k-value" id="value">–</strong><small class="k-sub" id="value-copy">Marktwert der Aktien + Cash</small></article>
+    <article class="card kpi"><p class="k-label">Cash</p><strong class="k-value" id="cash-value">–</strong><small class="k-sub" id="cash-perc">Anteil am Depot</small></article>
     <article class="card kpi"><p class="k-label">Zum Vortag</p><strong class="k-value" id="day-perc">–</strong><small class="k-sub" id="day-eur">Zum vorherigen Schlussstand</small></article>
     <article class="card kpi"><p class="k-label">Seit Start</p><strong class="k-value" id="total-perc">–</strong><small class="k-sub" id="total-eur">Seit 01.12.2026</small></article>
     <article class="card kpi"><p class="k-label">Aktueller DD</p><strong class="k-value" id="metric-current-dd">–</strong><small class="k-sub">Vom Hoch · Tagesstände + aktuell</small></article>
     <article class="card kpi"><p class="k-label">Maximaler DD</p><strong class="k-value" id="metric-max-dd">–</strong><small class="k-sub">Seit Start · Tagesstände + aktuell</small></article>
-    <article class="card kpi"><p class="k-label">Cash</p><strong class="k-value" id="cash-value">–</strong><small class="k-sub" id="cash-perc">Anteil am Depot</small></article>
   </section>
   <div class="grid">
     <figure class="card c-pad" aria-labelledby="kurve-title">
@@ -212,11 +214,48 @@
     svg.setAttribute('aria-label',`Depotverlauf ${short?'am letzten dargestellten Handelstag':'seit 01.12.2026'}. Letzter Wert ${money(d.total)}.`);
     svg.innerHTML=`<defs><linearGradient id="depot-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#82afe3" stop-opacity=".39"/><stop offset="100%" stop-color="#e6effa" stop-opacity=".18"/></linearGradient></defs>${hgrid}${span?`<path d="${line} L${lastX} ${bottom} H${left}Z" fill="url(#depot-fill)"/><path d="${line}" fill="none" stroke="#286fb4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`:''}<circle cx="${lastX}" cy="${lastY}" r="4.5" fill="#276db1" stroke="#fff" stroke-width="1.2"><title>${stamp(d.updated_at)}: ${money(d.total)}</title></circle>${labels}`;
   }
+  // Zeitvergleich pro Börse; Browser-Zeitzone ist dafür unerheblich.
+  const stopSessions={NDX:{tz:'America/New_York',open:570,close:960},HDAX:{tz:'Europe/Berlin',open:540,close:1050}};
+  function stopLocal(ms,tzName){
+    const x=new Intl.DateTimeFormat('en-GB',{timeZone:tzName,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(ms));
+    const n=k=>Number(x.find(v=>v.type===k).value);
+    const date=Date.UTC(n('year'),n('month')-1,n('day'));
+    return {date,weekday:new Date(date).getUTCDay(),minute:n('hour')*60+n('minute')};
+  }
+  function stopClosedCarry(d,now){
+    const asof=Date.parse(d.updated_at),age=now-asof;
+    if(age<0 || age>4*86400000 || !d.positions.length || d.trailing_stop?.status!=='ok')return false;
+    for(const p of d.positions){
+      const cfg=stopSessions[p.market];
+      if(!cfg || p.quote_type!=='close' || !timestamp(p.quote_at))return false;
+      const snap=stopLocal(asof,cfg.tz), quote=stopLocal(Date.parse(p.quote_at),cfg.tz), cur=stopLocal(now,cfg.tz);
+      // Nur ein am regulären Handelstag nach Schluss geprüfter Tages-Schlussstand.
+      if(snap.weekday===0 || snap.weekday===6 || snap.minute<cfg.close || quote.date!==snap.date || Date.parse(p.quote_at)>asof+60000)return false;
+      const days=(cur.date-snap.date)/86400000;
+      if(!Number.isInteger(days)||days<0||days>4)return false;
+      if(days===0){if(cur.minute<cfg.close)return false;continue}
+      for(let i=1;i<days;i++){
+        const wd=new Date(snap.date+i*86400000).getUTCDay();
+        if(wd!==0&&wd!==6)return false; // Feiertage nicht erraten.
+      }
+      if(cur.weekday!==0&&cur.weekday!==6&&cur.minute>=cfg.open)return false;
+    }
+    return true;
+  }
   function stopView(d){
     const bad={status:'unavailable',warnings:[]};
-    if(!d || !timestamp(d.updated_at) || Date.now()-Date.parse(d.updated_at)>3*60*60*1000 || Date.parse(d.updated_at)>Date.now()+60000)return bad;
+    const now=Date.now();
+    if(!d || !timestamp(d.updated_at) || Date.parse(d.updated_at)>now+60000)return bad;
     const v=d.trailing_stop;
-    if(!v || !['ok','unavailable'].includes(v.status) || !Array.isArray(v.warnings))return bad;
+    if(!v || !['ok','unavailable'].includes(v.status) || !Array.isArray(v.warnings) || !Array.isArray(d.positions))return bad;
+    // Eine geöffnete reguläre Sitzung braucht einen zeitnahen Intraday-Kurs.
+    for(const p of d.positions){
+      const cfg=stopSessions[p.market]; if(!cfg)return bad;
+      const loc=stopLocal(now,cfg.tz),active=loc.weekday!==0&&loc.weekday!==6&&loc.minute>=cfg.open&&loc.minute<cfg.close;
+      if(active && (!timestamp(p.quote_at) || p.quote_type!=='last' || Date.parse(p.quote_at)>now+60000 || now-Date.parse(p.quote_at)>2*3600000 || stopLocal(Date.parse(p.quote_at),cfg.tz).date!==loc.date))return bad;
+    }
+    const extended=now-Date.parse(d.updated_at)>3*3600000;
+    if(extended && !stopClosedCarry(d,now))return bad;
     const held=new Set(d.positions.map(x=>x.ticker)),seen=new Set();
     for(const w of v.warnings){
       if(!w || typeof w.ticker!=='string' || !held.has(w.ticker) || seen.has(w.ticker)
@@ -224,7 +263,7 @@
         || !finite(w.distance_pct) || !timestamp(w.quote_at) || typeof w.currency!=='string' || !/^[A-Z]{3}$/.test(w.currency))return bad;
       seen.add(w.ticker);
     }
-    return v;
+    return {...v,closedCarry:extended};
   }
   function stopLabel(w){
     if(w.kind==='confirmed')return '🔴 Trailing-Stop bestätigt';
@@ -234,6 +273,9 @@
   }
   function renderStopSection(d){
     const v=stopView(d),visible=v.status==='unavailable'||v.warnings.length>0;
+    const note=$('stop-overnight-note');
+    note.hidden=!v.closedCarry;
+    if(v.closedCarry) note.textContent='Stopprüfung: letzter geprüfter Schlussstand vom '+stamp(d.updated_at)+' · keine aktuelle Intraday-Prüfung.';
     $('stop-section').hidden=!visible;
     if(!visible)return;
     set('stop-asof','Depotstand: '+stamp(d.updated_at));
@@ -407,6 +449,7 @@
       if (!state.data || Date.parse(next.updated_at)>=Date.parse(state.data.updated_at)) state.data=next;
       render();
     } catch {
+      if(state.data){renderStopSection(state.data);renderPositions();}
       set('feed-note',state.data?'Die Aktualisierung ist gerade nicht möglich. Angezeigt wird der letzte erfolgreich geladene Stand.':'Seite eingerichtet. Depotwerte erscheinen nach dem ersten Datenlauf.');
       $('feed-note').hidden=false;$('feed-note').classList.toggle('warning',!!state.data);
     } finally {
