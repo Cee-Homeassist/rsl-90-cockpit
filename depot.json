@@ -141,7 +141,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-22T12:15:56+01:00",
+  "updated_at": "2026-12-22T13:15:43+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-21T22:00:00+01:00",
@@ -152,8 +152,8 @@
     "HDAX": "open"
   },
   "usd_eur": {
-    "rate": 0.934492,
-    "at": "2026-12-22T12:15:08+01:00"
+    "rate": 0.934317,
+    "at": "2026-12-22T13:15:10+01:00"
   },
   "history": [
     {
@@ -767,6 +767,10 @@
     {
       "at": "2026-12-22T12:15:56+01:00",
       "equity_eur": 10034.3
+    },
+    {
+      "at": "2026-12-22T13:15:43+01:00",
+      "equity_eur": 10030.56
     }
   ],
   "positions": [
@@ -781,7 +785,20 @@
       "quote_price": 496.16,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1213.56
+      "value_eur": 1213.33
+    },
+    {
+      "ticker": "EUZ.DE",
+      "name": "Eckert & Ziegler SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 62.7760237257317,
+      "entry_price": 15.85,
+      "cost_eur": 996.4975,
+      "quote_price": 17.13,
+      "quote_at": "2026-12-22T12:55:00+01:00",
+      "quote_type": "last",
+      "value_eur": 1075.35
     },
     {
       "ticker": "REGN",
@@ -794,20 +811,7 @@
       "quote_price": 1029.86,
       "quote_at": "2026-12-21T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1074.81
-    },
-    {
-      "ticker": "EUZ.DE",
-      "name": "Eckert & Ziegler SE",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 62.7760237257317,
-      "entry_price": 15.85,
-      "cost_eur": 996.4975,
-      "quote_price": 17.09,
-      "quote_at": "2026-12-22T11:53:06+01:00",
-      "quote_type": "last",
-      "value_eur": 1072.84
+      "value_eur": 1074.61
     },
     {
       "ticker": "MRNA",
@@ -820,7 +824,7 @@
       "quote_price": 245.66,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1027.22
+      "value_eur": 1027.03
     },
     {
       "ticker": "IDXX",
@@ -833,7 +837,7 @@
       "quote_price": 719.28,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1023.27
+      "value_eur": 1023.08
     },
     {
       "ticker": "GEHC",
@@ -846,7 +850,7 @@
       "quote_price": 77.82,
       "quote_at": "2026-12-21T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 947.51
+      "value_eur": 947.33
     },
     {
       "ticker": "ROP",
@@ -859,7 +863,7 @@
       "quote_price": 450.68,
       "quote_at": "2026-12-21T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 940.87
+      "value_eur": 940.7
     },
     {
       "ticker": "GILD",
@@ -872,20 +876,7 @@
       "quote_price": 155.66,
       "quote_at": "2026-12-21T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 906.23
-    },
-    {
-      "ticker": "HEI.DE",
-      "name": "Heidelberg Materials AG",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 5.350900867596954,
-      "entry_price": 185.95,
-      "cost_eur": 996.4975,
-      "quote_price": 167.65,
-      "quote_at": "2026-12-22T12:00:02+01:00",
-      "quote_type": "last",
-      "value_eur": 897.08
+      "value_eur": 906.06
     },
     {
       "ticker": "ZAL.DE",
@@ -895,10 +886,23 @@
       "quantity": 34.18069320294608,
       "entry_price": 29.11,
       "cost_eur": 996.4975,
-      "quote_price": 26.21,
-      "quote_at": "2026-12-22T12:00:55+01:00",
+      "quote_price": 26.16,
+      "quote_at": "2026-12-22T12:59:45+01:00",
       "quote_type": "last",
-      "value_eur": 895.88
+      "value_eur": 894.17
+    },
+    {
+      "ticker": "HEI.DE",
+      "name": "Heidelberg Materials AG",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 5.350900867596954,
+      "entry_price": 185.95,
+      "cost_eur": 996.4975,
+      "quote_price": 167.05,
+      "quote_at": "2026-12-22T12:59:45+01:00",
+      "quote_type": "last",
+      "value_eur": 893.87
     }
   ]
 }
