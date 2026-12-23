@@ -84,6 +84,7 @@
     </section>
   </div>
   <section class="card c-pad extra-metrics" aria-labelledby="extra-title"><div class="c-head"><div><h2 id="extra-title">Kennzahlen auf einen Blick</h2><p>Modellwerte seit Depotstart</p></div></div><div class="extra-grid"><div class="extra-tile"><span class="extra-label">Höchststand</span><strong class="extra-value" id="metric-peak">–</strong><span class="extra-note">Tagesstände + aktuell</span></div><div class="extra-tile"><span class="extra-label">Bester Monat</span><strong class="extra-value" id="metric-best">–</strong><span class="extra-note" id="metric-best-note">Wartet auf Daten</span></div><div class="extra-tile"><span class="extra-label">Schwächster Monat</span><strong class="extra-value" id="metric-worst">–</strong><span class="extra-note" id="metric-worst-note">Wartet auf Daten</span></div><div class="extra-tile"><span class="extra-label">Investitionsquote</span><strong class="extra-value" id="metric-invest">–</strong><span class="extra-note">Aktuelle Aktienwerte / Depotwert</span></div></div><p id="metrics-unavailable" class="metrics-warning" hidden>Einige Kennzahlen sind derzeit nicht verfügbar, weil die benötigte Tageshistorie fehlt oder nicht aktuell ist.</p><div class="metric-info"><strong class="metric-info-title">Berechnung der Kennzahlen</strong><p>Höchststand und Drawdowns verwenden modellierte Tages-Schlussstände seit Depotstart und den zuletzt angezeigten Depotwert. Zwischenzeitliche historische Tageshöchst- und -tiefststände werden nicht vollständig erfasst. Bester und schwächster Monat berücksichtigen nur abgeschlossene Monate.</p><p>Volatilität und Sharpe Ratio werden hier noch nicht berechnet; ihre gewünschte Mindestlaufzeit ist nicht festgelegt. Alle Angaben sind Modellwerte, keine Brokerdaten.</p></div></section>
+  <section id="kurs-warnungen" class="card c-pad" role="status" style="margin-bottom:13px;background:#fff8e9;border:1px solid #f1dfb6;" hidden><h2>⚠ Hinweise zur Kursgrundlage</h2><ul id="kurs-warnungen-liste"></ul><p>Eine rechnerische Ausbuchung ist kein bestätigter Verkauf oder Brokererlös.</p></section>
   <section class="card holdings" aria-labelledby="hold-title">
     <div class="c-head hold-head"><div><h2 id="hold-title">Aktueller Depotbestand</h2><p>Stand der Bestände: <span id="holdings-asof">–</span> · <span id="filter-count">Wartet auf Daten</span></p></div>
       <div class="seg filter-nav" id="market-controls" role="group" aria-label="Bestand nach Markt filtern"><button type="button" data-market="all" aria-pressed="true" disabled>Alle</button><button type="button" data-market="us" aria-pressed="false" disabled>Nasdaq-100</button><button type="button" data-market="de" aria-pressed="false" disabled>HDAX</button></div>
@@ -400,6 +401,9 @@
   }
   function render() {
     const d=state.data;
+    const warn=Array.isArray(d.kurs_warnungen)?d.kurs_warnungen.filter(x=>typeof x==='string' && x.trim()):[];
+    $('kurs-warnungen').hidden=!warn.length;
+    $('kurs-warnungen-liste').innerHTML=warn.map(x=>`<li>${esc(x)}</li>`).join('');
     renderMetrics(d);
     renderMonthly(d);
     renderStopSection(d);
