@@ -105,7 +105,7 @@
     <div class="c-head"><div><h2 id="monthly-title">📅 Vorschau nächster Monatscheck</h2><p id="monthly-asof">Wartet auf Daten</p></div></div>
     <p style="font-size:12px;color:#6e561e;background:#fff8e9;border:1px solid #f1dfb6;border-radius:8px;padding:10px 12px;margin:10px 0;">Unverbindliche Momentaufnahme auf Basis der letzten abgeschlossenen Kurse. Bis zum Monatscheck können sich Kurse, Bestand und Vorschläge ändern. Keine Order.</p>
     <div id="monthly-changes" style="font-size:13px;line-height:1.55;color:#334155;">Vorschau noch nicht verfügbar.</div>
-    <p style="font-size:12px;color:#8a3434;margin:10px 0 0;">Tägliche Trailing-Stops können den Bestand bereits vor dem Monatscheck verändern.</p>
+    <p id="stop-footer" style="font-size:12px;color:#8a3434;margin:10px 0 0;">Tägliche Trailing-Stops können den Bestand bereits vor dem Monatscheck verändern.</p>
   </section>
   <section class="card c-pad matrix-card" aria-labelledby="matrix-title"><div class="c-head"><div><h2 id="matrix-title">Renditematrix</h2><p>Monatliche Modellrenditen in EUR · seit 01.12.2026</p></div></div><div id="return-matrix" class="metric-note">Wartet auf Daten.</div><p class="metric-note">* Laufender Monat bzw. laufendes Jahr bis zum angezeigten Depotstand; noch nicht endgültig. Jahresrenditen sind verkettet. Auf dem Handy seitlich wischen.</p></section>
   <footer class="data-caution"><span><strong>Stundenupdate:</strong> bewertet den Modellbestand und löst keine Order aus.</span><span><strong>Stop-Prüfung:</strong> separat um 23:00 Uhr.</span></footer>
@@ -249,7 +249,10 @@
     const now=Date.now();
     if(!d || !timestamp(d.updated_at) || Date.parse(d.updated_at)>now+60000)return bad;
     const v=d.trailing_stop;
-    if(!v || !['ok','unavailable'].includes(v.status) || !Array.isArray(v.warnings) || !Array.isArray(d.positions))return bad;
+    if(!v || !['ok','unavailable','disabled'].includes(v.status) || !Array.isArray(v.warnings) || !Array.isArray(d.positions))return bad;
+    // Status nur von einem echten Snapshot übernehmen; bei veralteten Daten
+    // nicht aus einer alten Einstellung auf das aktuelle Modell schließen.
+    if(v.status==='disabled')return v.warnings.length===0 && now-Date.parse(d.updated_at)<=3*3600000 ? {...v,closedCarry:false} : bad;
     // Eine geöffnete reguläre Sitzung braucht einen zeitnahen Intraday-Kurs.
     for(const p of d.positions){
       const cfg=stopSessions[p.market]; if(!cfg)return bad;
@@ -274,13 +277,20 @@
     return '⚠ Stop nähert sich · Abstand '+pct(w.distance_pct);
   }
   function renderStopSection(d){
-    const v=stopView(d),visible=v.status==='unavailable'||v.warnings.length>0;
+    const v=stopView(d),visible=v.status==='disabled'||v.status==='unavailable'||v.warnings.length>0;
     const note=$('stop-overnight-note');
     note.hidden=!v.closedCarry;
     if(v.closedCarry) note.textContent='Stopprüfung: letzter geprüfter Schlussstand vom '+stamp(d.updated_at)+' · keine aktuelle Intraday-Prüfung.';
     $('stop-section').hidden=!visible;
     if(!visible)return;
     set('stop-asof','Depotstand: '+stamp(d.updated_at));
+    $('stop-footer').hidden=v.status==='disabled';
+    if(v.status==='disabled'){
+      set('stop-title','Trailing-Stop deaktiviert');
+      $('stop-content').innerHTML='<div class="stop-box unavailable"><strong>Kein automatischer Trailing-Stop-Verkauf im Modell.</strong><br>Andere Verkaufsregeln bleiben aktiv. Eventuelle Stop-Orders beim Broker bleiben unverändert.</div>';
+      return;
+    }
+    set('stop-title','⚠ Trailing-Stop · separat vom Monatscheck');
     const unavailable=v.status==='unavailable'?'<div class="stop-box unavailable"><strong>Stop-Status teilweise oder vollständig nicht verfügbar.</strong><br>Bitte Depotstand und Datenlauf prüfen; fehlende Warnung ist keine Entwarnung.</div>':'';
     const items=v.warnings.map(w=>`<div class="stop-box ${w.kind==='confirmed'?'confirmed':''}"><strong>${esc(w.ticker)} · ${esc(stopLabel(w))}</strong><br>Letzter Kurs: ${price(w.quote_price,w.currency)} · Stop-Schwelle: ${price(w.stop_price,w.currency)} · Abstand: ${pct(w.distance_pct)}<br><span class="muted">Kursstand ${esc(stamp(w.quote_at))} · ${w.kind==='confirmed'?'Schlusskursprüfung und Telegram-Meldung bestätigt. Verkauf laut Modell zur nächsten Börseneröffnung; keine Order.':w.kind==='pending'?'Schlusskursprüfung bzw. Telegram-Bestätigung noch ausstehend. Keine Order.':'Momentaufnahme; noch kein bestätigter Stop.'}</span></div>`).join('');
     $('stop-content').innerHTML=unavailable+items;

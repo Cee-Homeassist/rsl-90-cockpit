@@ -80,8 +80,7 @@
   },
   "kurs_warnungen": [],
   "trailing_stop": {
-    "status": "ok",
-    "reason": null,
+    "status": "disabled",
     "warnings": []
   },
   "monthly_preview": {
@@ -154,7 +153,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-26T23:01:37+01:00",
+  "updated_at": "2026-12-27T17:36:15+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-24T22:00:00+01:00",
@@ -1043,6 +1042,10 @@
     },
     {
       "at": "2026-12-26T23:01:37+01:00",
+      "equity_eur": 10207.61
+    },
+    {
+      "at": "2026-12-27T17:36:15+01:00",
       "equity_eur": 10207.61
     }
   ],
