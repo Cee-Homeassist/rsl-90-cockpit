@@ -157,7 +157,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-29T16:15:39+01:00",
+  "updated_at": "2026-12-29T17:15:36+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-28T22:00:00+01:00",
@@ -168,8 +168,8 @@
     "HDAX": "open"
   },
   "usd_eur": {
-    "rate": 0.93668,
-    "at": "2026-12-29T16:15:39+01:00"
+    "rate": 0.938262,
+    "at": "2026-12-29T17:14:43+01:00"
   },
   "history": [
     {
@@ -1147,6 +1147,10 @@
     {
       "at": "2026-12-29T16:15:39+01:00",
       "equity_eur": 10184.9
+    },
+    {
+      "at": "2026-12-29T17:15:36+01:00",
+      "equity_eur": 10238.35
     }
   ],
   "positions": [
@@ -1158,23 +1162,10 @@
       "quantity": 2.617354356122956,
       "entry_price": 406.7,
       "cost_eur": 996.4975,
-      "quote_price": 496.32,
-      "quote_at": "2026-12-29T16:15:39+01:00",
+      "quote_price": 493.1,
+      "quote_at": "2026-12-29T17:15:35+01:00",
       "quote_type": "last",
-      "value_eur": 1216.79
-    },
-    {
-      "ticker": "EUZ.DE",
-      "name": "Eckert & Ziegler SE",
-      "market": "HDAX",
-      "currency": "EUR",
-      "quantity": 62.7760237257317,
-      "entry_price": 15.85,
-      "cost_eur": 996.4975,
-      "quote_price": 17.39,
-      "quote_at": "2026-12-29T16:00:08+01:00",
-      "quote_type": "last",
-      "value_eur": 1091.68
+      "value_eur": 1210.94
     },
     {
       "ticker": "REGN",
@@ -1184,23 +1175,23 @@
       "quantity": 1.1168026760271168,
       "entry_price": 953.16,
       "cost_eur": 996.4975,
-      "quote_price": 1040.51,
-      "quote_at": "2026-12-29T16:15:30+01:00",
+      "quote_price": 1045.25,
+      "quote_at": "2026-12-29T17:15:29+01:00",
       "quote_type": "last",
-      "value_eur": 1088.46
+      "value_eur": 1095.27
     },
     {
-      "ticker": "IDXX",
-      "name": "Idexx Laboratories",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 1.5223560607249405,
-      "entry_price": 699.24,
+      "ticker": "EUZ.DE",
+      "name": "Eckert & Ziegler SE",
+      "market": "HDAX",
+      "currency": "EUR",
+      "quantity": 62.7760237257317,
+      "entry_price": 15.85,
       "cost_eur": 996.4975,
-      "quote_price": 726.15,
-      "quote_at": "2026-12-29T16:12:57+01:00",
+      "quote_price": 17.44,
+      "quote_at": "2026-12-29T16:59:08+01:00",
       "quote_type": "last",
-      "value_eur": 1035.46
+      "value_eur": 1094.81
     },
     {
       "ticker": "MRNA",
@@ -1210,10 +1201,23 @@
       "quantity": 4.474594410785959,
       "entry_price": 237.9,
       "cost_eur": 996.4975,
-      "quote_price": 242.15,
-      "quote_at": "2026-12-29T16:15:39+01:00",
+      "quote_price": 249.15,
+      "quote_at": "2026-12-29T17:15:36+01:00",
       "quote_type": "last",
-      "value_eur": 1014.91
+      "value_eur": 1046.02
+    },
+    {
+      "ticker": "IDXX",
+      "name": "Idexx Laboratories",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.5223560607249405,
+      "entry_price": 699.24,
+      "cost_eur": 996.4975,
+      "quote_price": 728.83,
+      "quote_at": "2026-12-29T17:14:32+01:00",
+      "quote_type": "last",
+      "value_eur": 1041.04
     },
     {
       "ticker": "GEHC",
@@ -1223,10 +1227,10 @@
       "quantity": 13.02914016914747,
       "entry_price": 81.7,
       "cost_eur": 996.4975,
-      "quote_price": 79.64,
-      "quote_at": "2026-12-29T16:15:39+01:00",
+      "quote_price": 79.79,
+      "quote_at": "2026-12-29T17:15:08+01:00",
       "quote_type": "last",
-      "value_eur": 971.94
+      "value_eur": 975.41
     },
     {
       "ticker": "GILD",
@@ -1236,10 +1240,10 @@
       "quantity": 6.230000299038979,
       "entry_price": 170.87,
       "cost_eur": 996.4975,
-      "quote_price": 165.21,
-      "quote_at": "2026-12-29T16:15:36+01:00",
+      "quote_price": 165.81,
+      "quote_at": "2026-12-29T17:15:30+01:00",
       "quote_type": "last",
-      "value_eur": 964.09
+      "value_eur": 969.22
     },
     {
       "ticker": "ROP",
@@ -1249,10 +1253,10 @@
       "quantity": 2.2340200666372243,
       "entry_price": 476.49,
       "cost_eur": 996.4975,
-      "quote_price": 453.59,
-      "quote_at": "2026-12-29T16:15:01+01:00",
+      "quote_price": 455.04,
+      "quote_at": "2026-12-29T17:14:05+01:00",
       "quote_type": "last",
-      "value_eur": 949.17
+      "value_eur": 953.81
     },
     {
       "ticker": "HEI.DE",
@@ -1262,10 +1266,10 @@
       "quantity": 5.350900867596954,
       "entry_price": 185.95,
       "cost_eur": 996.4975,
-      "quote_price": 171.0,
-      "quote_at": "2026-12-29T16:00:38+01:00",
+      "quote_price": 170.7,
+      "quote_at": "2026-12-29T17:00:10+01:00",
       "quote_type": "last",
-      "value_eur": 915.0
+      "value_eur": 913.4
     },
     {
       "ticker": "ZAL.DE",
@@ -1275,10 +1279,10 @@
       "quantity": 34.18069320294608,
       "entry_price": 29.11,
       "cost_eur": 996.4975,
-      "quote_price": 26.4,
-      "quote_at": "2026-12-29T16:00:38+01:00",
+      "quote_price": 26.43,
+      "quote_at": "2026-12-29T17:00:11+01:00",
       "quote_type": "last",
-      "value_eur": 902.37
+      "value_eur": 903.4
     }
   ]
 }
