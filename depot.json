@@ -165,7 +165,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-31T16:15:41+01:00",
+  "updated_at": "2026-12-31T17:15:42+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-30T22:00:00+01:00",
@@ -176,8 +176,8 @@
     "HDAX": "closed"
   },
   "usd_eur": {
-    "rate": 0.945269,
-    "at": "2026-12-31T16:15:41+01:00"
+    "rate": 0.946342,
+    "at": "2026-12-31T17:15:42+01:00"
   },
   "history": [
     {
@@ -1283,6 +1283,10 @@
     {
       "at": "2026-12-31T16:15:41+01:00",
       "equity_eur": 10264.4
+    },
+    {
+      "at": "2026-12-31T17:15:42+01:00",
+      "equity_eur": 10237.0
     }
   ],
   "positions": [
@@ -1294,10 +1298,10 @@
       "quantity": 2.617354356122956,
       "entry_price": 404.08,
       "cost_eur": 996.4975,
-      "quote_price": 487.31,
-      "quote_at": "2026-12-31T16:15:37+01:00",
+      "quote_price": 485.91,
+      "quote_at": "2026-12-31T17:15:42+01:00",
       "quote_type": "last",
-      "value_eur": 1205.66
+      "value_eur": 1203.56
     },
     {
       "ticker": "REGN",
@@ -1307,23 +1311,10 @@
       "quantity": 1.1168026760271168,
       "entry_price": 947.0,
       "cost_eur": 996.4975,
-      "quote_price": 1033.74,
-      "quote_at": "2026-12-31T16:15:00+01:00",
+      "quote_price": 1031.24,
+      "quote_at": "2026-12-31T17:14:58+01:00",
       "quote_type": "last",
-      "value_eur": 1091.3
-    },
-    {
-      "ticker": "MRNA",
-      "name": "Moderna",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 4.474594410785959,
-      "entry_price": 236.36,
-      "cost_eur": 996.4975,
-      "quote_price": 256.92,
-      "quote_at": "2026-12-31T16:15:41+01:00",
-      "quote_type": "last",
-      "value_eur": 1086.69
+      "value_eur": 1089.89
     },
     {
       "ticker": "EUZ.DE",
@@ -1339,6 +1330,19 @@
       "value_eur": 1084.14
     },
     {
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 4.474594410785959,
+      "entry_price": 236.36,
+      "cost_eur": 996.4975,
+      "quote_price": 253.84,
+      "quote_at": "2026-12-31T17:15:24+01:00",
+      "quote_type": "last",
+      "value_eur": 1074.88
+    },
+    {
       "ticker": "IDXX",
       "name": "Idexx Laboratories",
       "market": "NDX",
@@ -1346,10 +1350,10 @@
       "quantity": 1.5223560607249405,
       "entry_price": 694.72,
       "cost_eur": 996.4975,
-      "quote_price": 719.02,
-      "quote_at": "2026-12-31T16:10:31+01:00",
+      "quote_price": 717.42,
+      "quote_at": "2026-12-31T17:12:24+01:00",
       "quote_type": "last",
-      "value_eur": 1034.7
+      "value_eur": 1033.57
     },
     {
       "ticker": "GEHC",
@@ -1359,10 +1363,10 @@
       "quantity": 13.02914016914747,
       "entry_price": 81.17,
       "cost_eur": 996.4975,
-      "quote_price": 79.35,
-      "quote_at": "2026-12-31T16:15:06+01:00",
+      "quote_price": 78.98,
+      "quote_at": "2026-12-31T17:15:42+01:00",
       "quote_type": "last",
-      "value_eur": 977.28
+      "value_eur": 973.83
     },
     {
       "ticker": "GILD",
@@ -1372,10 +1376,10 @@
       "quantity": 6.230000299038979,
       "entry_price": 169.76,
       "cost_eur": 996.4975,
-      "quote_price": 164.19,
-      "quote_at": "2026-12-31T16:15:22+01:00",
+      "quote_price": 163.76,
+      "quote_at": "2026-12-31T17:15:42+01:00",
       "quote_type": "last",
-      "value_eur": 966.92
+      "value_eur": 965.48
     },
     {
       "ticker": "ROP",
@@ -1385,10 +1389,10 @@
       "quantity": 2.2340200666372243,
       "entry_price": 473.41,
       "cost_eur": 996.4975,
-      "quote_price": 454.64,
-      "quote_at": "2026-12-31T16:13:46+01:00",
+      "quote_price": 451.26,
+      "quote_at": "2026-12-31T17:15:42+01:00",
       "quote_type": "last",
-      "value_eur": 960.09
+      "value_eur": 954.03
     },
     {
       "ticker": "HEI.DE",
