@@ -165,7 +165,7 @@
   "start_date": "2026-12-01",
   "start_eur": 10000,
   "positions_as_of": "2026-12-01",
-  "updated_at": "2026-12-31T10:15:41+01:00",
+  "updated_at": "2026-12-31T11:15:43+01:00",
   "cash_eur": 35.03,
   "previous_close": {
     "at": "2026-12-30T22:00:00+01:00",
@@ -176,8 +176,8 @@
     "HDAX": "closed"
   },
   "usd_eur": {
-    "rate": 0.943841,
-    "at": "2026-12-31T10:15:41+01:00"
+    "rate": 0.943485,
+    "at": "2026-12-31T11:15:43+01:00"
   },
   "history": [
     {
@@ -1259,6 +1259,10 @@
     {
       "at": "2026-12-31T10:15:41+01:00",
       "equity_eur": 10304.32
+    },
+    {
+      "at": "2026-12-31T11:15:43+01:00",
+      "equity_eur": 10301.56
     }
   ],
   "positions": [
@@ -1273,7 +1277,7 @@
       "quote_price": 495.14,
       "quote_at": "2026-12-30T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1223.18
+      "value_eur": 1222.72
     },
     {
       "ticker": "MRNA",
@@ -1286,7 +1290,7 @@
       "quote_price": 259.88,
       "quote_at": "2026-12-30T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1097.55
+      "value_eur": 1097.14
     },
     {
       "ticker": "REGN",
@@ -1299,7 +1303,7 @@
       "quote_price": 1038.25,
       "quote_at": "2026-12-30T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1094.4
+      "value_eur": 1093.99
     },
     {
       "ticker": "EUZ.DE",
@@ -1325,7 +1329,7 @@
       "quote_price": 726.3,
       "quote_at": "2026-12-30T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 1043.59
+      "value_eur": 1043.2
     },
     {
       "ticker": "GEHC",
@@ -1338,7 +1342,7 @@
       "quote_price": 79.27,
       "quote_at": "2026-12-30T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 974.82
+      "value_eur": 974.45
     },
     {
       "ticker": "GILD",
@@ -1351,7 +1355,7 @@
       "quote_price": 164.59,
       "quote_at": "2026-12-30T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 967.81
+      "value_eur": 967.45
     },
     {
       "ticker": "ROP",
@@ -1364,7 +1368,7 @@
       "quote_price": 455.86,
       "quote_at": "2026-12-30T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 961.21
+      "value_eur": 960.85
     },
     {
       "ticker": "HEI.DE",
